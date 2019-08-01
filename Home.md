@@ -19,4 +19,4 @@ In this wiki, you will find historical and technical information about the job f
 
 ### [Goals](caradoc_goals)
 
-### [Organizers - Hall of Fame](organizers.md)
+### [Organizers - Hall of Fame](organizers)
