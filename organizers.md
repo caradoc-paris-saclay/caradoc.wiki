@@ -97,7 +97,7 @@ Organizers :
 
 - Sakina Bensalem (CS)
 - Éléonore Taurou (CS)
-- Nolwenn
+- Nolwenn Briquet (CS)
 
 Companies : 6
 
