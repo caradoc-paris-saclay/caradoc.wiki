@@ -2,7 +2,7 @@
 
 ### Origins
 
-The job fair started in 2011 after an initiative of the research administration of Centrale Paris (before in became CentraleSupelec). It aimed at creating a contact between the PhD Students of Centrale Paris and their future employer, mostly French companies. At that time, it was called "Rencontre Entreprise Doctorant" and was conducted almost exclusively in French. After a few edition, Bich-Lien Doan of the research administration suggested to the organizing team to change the name into J-RED for "Journée de rencontre entreprise-doctorant".
+The job fair started in 2011 after an initiative of the research administration of Centrale Paris (before in became CentraleSupelec). It aimed at creating a contact between the PhD Students of Centrale Paris and their future employer, mostly French companies. At that time, it was called "Rencontres Entreprises-Doctorants" and was conducted almost exclusively in French. After the 5th edition, in 2016, Bich-Lien Doan of the research administration suggested to the organizing team to change the name into JRED for "Journée de rencontre entreprise-doctorant". In 2019, the acronym became J-RED.
 
 Since its beginnings, the job fair was organized by PhD Students and received help from CentraleSupelec (former Centrale Paris).
 

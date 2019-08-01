@@ -2,7 +2,7 @@
 
 Here, you will find the name of the braves that worked for your success.
 
-## 9th edition (birth of CARaDOC)
+## 9th edition (birth of CARaDOC) (2020)
 
 Team leader: Oscar de la Cruz (CS)
 
@@ -30,7 +30,7 @@ Paris-Saclay Team:
 - Sylvie Pommier
 - Hamida Muller
 
-## 8th edition (\#mythe)
+## 8th edition \#mythe (2019)
 
 Lead organizer: Arnaud Gallant (CS)
 
@@ -69,25 +69,27 @@ Musicians (Jazz concert):
 - Zagap
 
 Participants: 250 
+
 Companies: 25
 
-## 7th edition
+## 7th edition (2018)
 
 Lead organizer: Jérome Grenier (CS)
+Second lead : Fabien Coquery (CS)
 
 President of ATACS: Thomas Épalle (CS)
+Treasurer of ATACS: Nicolas Minesi (CS)
 
 Organizers:
 
-- Nicolas Minesi (CS)
-- Fabien Coquery (CS)
-- Anne
-- Antonin
+- Anne Zhang (CS) (Secretary)
+- Antonin De La Noce (CS)
 
 Participants: 50 (out of 95 registration)
+
 Companies: 7
 
-## 6th edition
+## 6th edition RED Becomes JRED (2017)
 
 Lead organizer: Moustapha Diallo (CS)
 
@@ -95,4 +97,25 @@ Organizers :
 
 - Sakina Bensalem (CS)
 - Éléonore Taurou (CS)
-- ?
+- Nolwenn
+
+Companies : 6
+
+## 5th edition (8/10/2015)
+
+President: Aude Bertrandias
+Vice-president: Moustapha Diallo
+
+Existing website : www.red.centralesupelec.fr
+Existing e-mail address : red@centralesupelec.fr
+
+CentraleSupelec Team:
+
+- Hervé Biausser (opening speech)
+- Estelle Iacone (presentator of the round table)
+
+Participants: >= 44
+
+Companies: 11 + ABG
+
+
