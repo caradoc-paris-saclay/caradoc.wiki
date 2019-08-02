@@ -2,7 +2,7 @@
 
 ### Origins
 
-The job fair started in 2011 after an initiative of the research administration of Centrale Paris (before in became CentraleSupelec). It aimed at creating a contact between the PhD Students of Centrale Paris and their future employer, mostly French companies. At that time, it was called "Rencontres Entreprises-Doctorants" and was conducted almost exclusively in French. After the 5th edition, in 2016, Bich-Lien Doan of the research administration suggested to the organizing team to change the name into JRED for "Journée de rencontre entreprise-doctorant". In 2019, the acronym became J-RED.
+The job fair started in 2011 after an initiative of the research administration of Centrale Paris (before in became CentraleSupelec). It aimed at creating a contact between the PhD Students of Centrale Paris and their future employer, mostly French companies. At that time, it was called "Rencontres Entreprises-Doctorants" and was conducted almost exclusively in French. After the 5th edition, in 2016, the organizing team decided to change the name of the job fair to "Journée de rencontre entreprise-doctorant", a modification that was well accepted by the CentraleSupelec research administration.
 
 Since its beginnings, the job fair was organized by PhD Students and received help from CentraleSupelec (former Centrale Paris).
 
@@ -18,4 +18,4 @@ With the 8th edition, the event started to get momentum. It acquired a domain na
 
 In order to include more of the demographics of PhD Students in Saclay to the job fair, the team of the 8th edition decided to open the recuitement of the next organizing team to all of Paris-Sacaly and to make the JRED and event friendly to English speakers.
 
-After having gathered the kernel of the new team (around mid June 2019), the lead organizer of the 8th edition asked the new members to choose a new name. Thus, CARaDOC, standing for *Careers and Doctors* was born.
+After having gathered the kernel of the new team (around mid June 2019), the lead organizer of the 8th edition asked the new members to choose a new name that would better correspond to the new paradigm. Thus, out of some twenty name proposals, CARaDOC, standing for *Careers and Doctors* was born.
