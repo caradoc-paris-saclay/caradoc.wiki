@@ -28,7 +28,8 @@ Steps :
 
 1. [Check is `~/.ssh` exist](#check_ssh_linux_mac)
 2. [Generate and link ssh keys with your Github account](#setup_ssh_linux_mac)
-3. [Clone repository](#clone_repo_linux_mac)
+3. [Seting up an ssh config](#config_ssh_linux_mac)
+4. [Clone repository](#clone_repo_linux_mac)
 
 <a name="check_ssh_linux_mac"></a>
 **1) Check is `~/.ssh` exist**
@@ -78,11 +79,27 @@ ls | grep "github_rsa"
 
 The `github_rsa_username.pub` is the public key that you will copy and add to your Github account. The other file is your private key and you should never copy it to your clipboard (like when you do `ctrl+c` or call the function `pbcopy`).
 
----
+Now, let's copy the public key to your clipboard and let's add it to your github.com account.
 
-Now let's add the ssh key to the `ssh-agent` so that we don't have to enter the passphrase every time we push/pull from the repository.
+To copy to the clipboard, you can either open the public key file in a graphic text editor, or use the following command if `pbcopy`is installed :
 
-First we need to start the ssh-agent.
+```
+pbcopy < ~/.ssh/github_rsa_username
+```
+
+Now, go to the section [Add the public ssh key to Github](#adding_ssh_github) before proceeding to the next session.
+
+<a name="config_ssh_linux_mac"></a>
+**3) Setting up an ssh config for the project**
+
+Here, we will try to make our life easier so that we don't have to specify all the time our git username nor have to enter our ssh passphrase when we push to Github.
+
+--
+**Passphrase**
+
+Let's add a reference to our ssh private key to the `ssh-agent`.
+
+First we need to start the `ssh-agent`.
 
 ```
 # start the ssh-agent in the background
@@ -104,7 +121,12 @@ ssh-add -K ssh-add ~/.ssh/github_rsa_username
 
 ```
 
-On Mac OSX, it is also necesseray to use an ssh config file. 
+---
+**SSH config file**
+
+Then let's create a **config** file to make your life easier. This is particularly usefull if you have several ssh account (or will have other ssh account). Therefore, we will create a config specific for Github. Since we gave a special name to our ssh key pair, this will also provide git with the knowledge of which key to use for the connection. From experience, such config files are especially useful under Mac OSX.
+
+First, let's make sure that a config file exists.
 
 ```
 cd ~/.ssh
@@ -112,7 +134,23 @@ touch config # doesn't erase the file if it exsits
 opent config # open a text editor
 ```
 
+
 Now copy-paste the following lines and replace `your_user_name` with your actual github username, the same as the one used when you log in github.com. Also, replace `github_rsa_username` with the name of the file containing your private key:
+
+On **Linux**
+
+```
+Host *
+ AddKeysToAgent yes
+Host github
+ HostName github.com
+ User your_user_name
+ IdentityFile ~/.ssh/github_rsa_username
+```
+
+On **Max OSX**
+
+The `AddKeysToAgent`and `UseKeychain`are required to permanently add the the private keys to the ssh keychain manager between reboots.
 
 ```
 Host *
@@ -124,20 +162,10 @@ Host github
  IdentityFile ~/.ssh/github_rsa_username
 ```
 
----
-
-Now, let's copy the public key to your clipboard and let's add it to your github.com account.
-
-To copy to the clipboard, you can either open the public key file in a graphic text editor, or use the following command if `pbcopy`is installed :
-
-```
-pbcopy < ~/.ssh/github_rsa_username
-```
-
-Now, got to the section [Add the public ssh key to Github](#adding_ssh_github) before proceeding to the next session.
+Note: `IgnoreUnknown UseKeychain` could be added to the **config** file to make a common config file between linux and Mac OSX.
 
 <a name="clone_repo_linux_mac"></a>
-**3) Clone repository**
+***4) Clone repository***
 
 You can clone the repository directly from SmartGit or do it from the terminal using the following instructions.
 
@@ -213,6 +241,11 @@ The link should have taken you to the *SSH and GPG keys* menu of your github.com
 2) Click on the link `New SSH Key`and paste the public key inside the **Key** box, add a **Title** (it can be the file name) and click on `Add SSH Key`.
  
 And it is done.
+
+Links to :
+
+- [Linux and Mac OSX  - Step 3: "Seting up an ssh config"](#config_ssh_linux_mac)
+- [Windows - Step 3: "Clone repository"](#clone_repo_windows)
 
 <a name="switching_html_ssh"></a>
 ### Switching from HTML to SSH
