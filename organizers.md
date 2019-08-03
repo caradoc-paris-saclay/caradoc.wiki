@@ -4,11 +4,9 @@ Here, you will find the name of the braves that worked for your success.
 
 ## 9th edition (birth of CARaDOC) (2020)
 
-Team leader: Oscar de la Cruz (CS)
-
-President of ATACS: Felipe Gonzales Venegas (CS)
-
-Treasurer of ATACS: Nicolas Moron (CS)
+- Team leader: Oscar de la Cruz (CS)
+- President of ATACS: Felipe Gonzales Venegas (CS)
+- Treasurer of ATACS: Nicolas Moron (CS)
 
 Organisers :
 
@@ -32,11 +30,9 @@ Paris-Saclay Team:
 
 ## 8th edition \#mythe (2019)
 
-Lead organizer: Arnaud Gallant (CS)
-
-President of ATACS: Jean Hassler (CS)
-
-Treasurer of ATACS: Ferréol Binot (CS)
+- Lead organizer: Arnaud Gallant (CS)
+- President of ATACS: Jean Hassler (CS)
+- Treasurer of ATACS: Ferréol Binot (CS)
 
 Organisers:
 
@@ -68,32 +64,29 @@ Musicians (Jazz concert):
 
 - Zagap
 
-Participants: 250 
-
-Companies: 25
+| Participants | Companies |
+|--------------|---|
+| 250 | 25 |
 
 ## 7th edition (2018)
 
-Lead organizer: Jérome Grenier (CS)
-
-Second lead: Fabien Coquery (CS)
-
-President of ATACS: Thomas Épalle (CS)
-
-Treasurer of ATACS: Nicolas Minesi (CS)
+- Lead organizer: Jérome Grenier (CS)
+- Second lead: Fabien Coquery (CS)
+- President of ATACS: Thomas Épalle (CS)
+- Treasurer of ATACS: Nicolas Minesi (CS)
 
 Organizers:
 
 - Anne Zhang (CS) (Secretary)
 - Antonin De La Noce (CS)
 
-Participants: 50 (out of 95 registration)
-
-Companies: 7
+| Participants | Companies |
+|--------------|---|
+| 50 (out of 95 registration) | 7 |
 
 ## 6th edition RED Becomes JRED (2017)
 
-Lead organizer: Moustapha Diallo (CS)
+- Lead organizer: Moustapha Diallo (CS)
 
 Organizers:
 
@@ -101,15 +94,14 @@ Organizers:
 - Éléonore Taurou (CS)
 - Nolwenn Briquet (CS)
 
-Participants: 100
-
-Companies: 6
+| Participants | Companies |
+|--------------|---|
+| 100 | 6 |
 
 ## 5th edition (8/10/2015)
 
-President: Aude Bertrandias
-
-Vice-president: Moustapha Diallo
+- President: Aude Bertrandias
+- Vice-president: Moustapha Diallo
 
 Existing website: www.red.centralesupelec.fr
 Existing e-mail address: red@centralesupelec.fr
@@ -119,8 +111,10 @@ CentraleSupelec Team:
 - Hervé Biausser (opening speech)
 - Estelle Iacone (presentator of the round table)
 
-Participants: >= 44
 
-Companies: 11 + ABG
+| Participants | Companies |
+|--------------|---|
+|>= 44 | 11 + ABG |
+
 
 
