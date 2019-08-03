@@ -1,12 +1,36 @@
 # Git
 
+## Table of contents
 
-## Importing the *jred* repository on your machine
+1. [Downloading the *jred* repository](#downloading_repo)
+2. [Working with ssh](#working_ssh)
+ - [Linux & Mac OSX](#linux_max)
+ - [Windows](#windows)
+ - [Adding the public ssh key to Github](adding_ssh_github)
+ - [Switching from HTML to SSH](#switching_html_ssh)
 
+
+<a name="downloading_repo"></a>
+## Downloading the *jred* repository
+```
+git clone git@github.com:atacs-centralesupelec/jred.git
+```
+
+<a name="working_ssh"></a>
+## Working with ssh
+
+<a name="linux_max"></a>
 ### Linux & Mac OSX
 
 If you already have added an ssh key to you github.com account, then you can proceed directly to the sub-section [3) Clone repository](#clone_repo_linux_mac).
 
+Steps :
+
+1. [Check is `~/.ssh` exist](#check_ssh_linux_mac)
+2. [Generate and link ssh keys with your Github account](#setup_ssh_linux_mac)
+3. [Clone repository](#clone_repo_linux_mac)
+
+<a name="check_ssh_linux_mac"></a>
 **1) Check is `~/.ssh` exist**
 
 Check if you have an `~/.ssh` folder:
@@ -26,6 +50,7 @@ mkdir ~/.ssh
 chmod 700 ~/.ssh
 ```
 
+<a name="setup_ssh_linux_mac"></a>
 **2) Generate and link ssh keys with your Github account**
 
 First, got to your ssh folder:
@@ -130,8 +155,16 @@ If you want to change the repository folder name, you can use:
 git clone git@github.com:atacs-centralesupelec/jred.git folder_name
 ```
 
+<a name="windows"></a>
 ### Windows
 
+Steps:
+
+1. [Check if PuTTY is installed](#check_putty)
+2. [Generate and link ssh keys with your Github account](#setup_ssh_windows)
+3. [Clone repository](#clone_repo_windows)
+
+<a name="check_putty"></a>
 **1) Check if PuTTY is installed**
 
 Go to Windows `Start menu → All Programs → PuTTY`.
@@ -142,6 +175,7 @@ It it is not installed, you can find it here:
 
 Choose the "MSI (‘Windows Installer’)" with the bit version that correspond to your computer (should be 64-bit for year > 2019).
 
+<a name="setup_ssh_windows"></a>
 **2) Generate and link ssh keys with your Github account**
 
 Go to Windows `Start menu → All Programs → PuTTY→ PuTTYgen`
@@ -160,6 +194,7 @@ Then select with your mouse the content inside the main box called `Public key f
 
 Now, to add this public key to you Github account, go to the next section [Add the public ssh key to Github](#adding_ssh_github).
 
+<a name="clone_repo_windows"></a>
 **3) Clone repository**
 
 Directly clone the repository from [SmartGit](https://www.syntevo.com/smartgit/).
@@ -179,7 +214,8 @@ The link should have taken you to the *SSH and GPG keys* menu of your github.com
  
 And it is done.
 
-### Clone repository
+<a name="switching_html_ssh"></a>
+### Switching from HTML to SSH
 
 We assume that you already have an ssh-key
 

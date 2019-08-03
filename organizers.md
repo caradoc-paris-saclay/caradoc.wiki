@@ -75,9 +75,11 @@ Companies: 25
 ## 7th edition (2018)
 
 Lead organizer: Jérome Grenier (CS)
-Second lead : Fabien Coquery (CS)
+
+Second lead: Fabien Coquery (CS)
 
 President of ATACS: Thomas Épalle (CS)
+
 Treasurer of ATACS: Nicolas Minesi (CS)
 
 Organizers:
@@ -93,21 +95,24 @@ Companies: 7
 
 Lead organizer: Moustapha Diallo (CS)
 
-Organizers :
+Organizers:
 
 - Sakina Bensalem (CS)
 - Éléonore Taurou (CS)
 - Nolwenn Briquet (CS)
 
-Companies : 6
+Participants: 100
+
+Companies: 6
 
 ## 5th edition (8/10/2015)
 
 President: Aude Bertrandias
+
 Vice-president: Moustapha Diallo
 
-Existing website : www.red.centralesupelec.fr
-Existing e-mail address : red@centralesupelec.fr
+Existing website: www.red.centralesupelec.fr
+Existing e-mail address: red@centralesupelec.fr
 
 CentraleSupelec Team:
 
