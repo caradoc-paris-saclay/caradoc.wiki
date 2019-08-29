@@ -13,7 +13,7 @@
 <a name="downloading_repo"></a>
 ## Downloading the *jred* repository
 ```
-git clone git@github.com:atacs-centralesupelec/jred.git
+git clone git@github.com:atacs-centralesupelec/caradoc.git
 ```
 
 <a name="working_ssh"></a>
