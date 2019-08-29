@@ -142,7 +142,7 @@ On **Linux**
 ```
 Host *
  AddKeysToAgent yes
-Host github
+Host github.com
  HostName github.com
  User your_user_name
  IdentityFile ~/.ssh/github_rsa_username
@@ -156,7 +156,7 @@ The `AddKeysToAgent`and `UseKeychain`are required to permanently add the the pri
 Host *
  AddKeysToAgent yes
  UseKeychain yes
-Host github
+Host github.com
  HostName github.com
  User your_user_name
  IdentityFile ~/.ssh/github_rsa_username
@@ -174,13 +174,13 @@ First `cd` to the location where you want to import the repository.
 Then, just do:
 
 ```
-git clone git@github.com:atacs-centralesupelec/jred.git
+git clone git@github.com:atacs-centralesupelec/caradoc.git
 ```
 
 If you want to change the repository folder name, you can use:
 
 ```
-git clone git@github.com:atacs-centralesupelec/jred.git folder_name
+git clone git@github.com:atacs-centralesupelec/caradoc.git folder_name
 ```
 
 <a name="windows"></a>
