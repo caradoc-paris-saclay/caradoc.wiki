@@ -1,4 +1,4 @@
-# JRED Wiki
+# CARaDOC Wiki
 
 The website project for CARaDOC (Careers and Doctors) is called JRED in tribute to the name of the PhD job fair that took place at CentraleSupelec before CARaDOC.
 
