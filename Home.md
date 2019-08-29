@@ -1,9 +1,8 @@
 # CARaDOC Wiki
 
-The website project for CARaDOC (Careers and Doctors) is called JRED in tribute to the name of the PhD job fair that took place at CentraleSupelec before CARaDOC.
-
 In this wiki, you will find historical and technical information about the job fair. However, **sensitive information should not be kept on this wiki since it belongs to a public repository**.
 
+CARaDOC (Careers and Doctors) is a the name of the University of Paris-Saclay PhD job fair, previously know as JRED (born within CentraleSupelec).
 
 ## Website
 
