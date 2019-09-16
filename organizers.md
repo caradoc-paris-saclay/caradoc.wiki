@@ -13,6 +13,7 @@ Organisers :
 - Abarna (INRA)
 - Khadidja (UVSQ)
 - Tiago (CS)
+- Cécile (INRA)
 
 Contributors:
 
