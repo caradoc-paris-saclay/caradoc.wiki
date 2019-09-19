@@ -9,6 +9,10 @@
  - [Adding the public ssh key to Github](adding_ssh_github)
  - [Switching from HTML to SSH](#switching_html_ssh)
 3. [Git: How to](#how_to)
+ - [Status and commits](#status_commits)
+ - [Branches](#branches)
+ - [Merging Branches](#merging_branches)
+ - [Revert commits](#revert_commit)
 
 
 <a name="downloading_repo"></a>
@@ -253,13 +257,14 @@ Links to :
 
 We assume that you already have an ssh-key
 
-<a name="howto"></a>
+<a name="how_to"></a>
 ## How to use Git
 
 Now, you should have a working git repository but you may not know how to use git. All the following functions will be executed from within the directory of the git repository cloned on your machine.
 
 One important remark: `git` is a file versioning software. It works 100% locally without the need of internet. To it was added the `git push/pull` commands that connect the local repository with the internet. But all other git commands are local to your machine. They can also perfom online operations but if an option is provided to them (not by default).
 
+<a name="status_commits"></a>
 ### Status and commits
 
 The simplest and first command to run with git is to get the current working status:
@@ -341,6 +346,7 @@ or, if you want to add all modified tracked files without using `git add`:
 git commit -a -m "I have explained hot to commit in git.md"
 ```
 
+<a name="branches"></a>
 ### Branches
 
 Whenever several people work on the same projects, they are tempted to make their own changes or to develop the main projects without wanting to break it. Thus, branches exist to answer these needs.
@@ -397,8 +403,8 @@ Delete a branch on your local filesystem
 git branch -d [name_of_your_branch]
 ```
 
-
-### Meging branches
+<a name="merging_branches"></a>
+### Meging branches and files
 
 
 #### Adding specific files from a branch to the master branch
@@ -418,6 +424,7 @@ Then if you do `git status`, you sell that the file are in the `master` branch c
 3. Finally, run `git commit -m` for merging the modifications to the specific files or to add the new files to the `master` branch.
 
 
+<a name="revert_commit"></a>
 ### Revert or checkout a commit
 
 ## Useful Commands
