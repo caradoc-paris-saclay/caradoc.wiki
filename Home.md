@@ -6,7 +6,9 @@ CARaDOC (Careers and Doctors) is a the name of the University of Paris-Saclay Ph
 
 ## Website
 
-### [Git - *How to* and best practice](git)
+### [Git - Installation](git_init)
+
+### [Git - *How to* and best practice](git_how_to)
 
 ### [Tree structure of the website](website_structure)
 
