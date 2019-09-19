@@ -400,6 +400,24 @@ git branch -d [name_of_your_branch]
 
 ### Meging branches
 
+
+#### Adding specific files from a branch to the master branch
+
+The main repository is `master` and we worked on a new feature on the `develop` branch. The question is: "How do I add the modifications to the master branch without having to solve all the merging conflicts on files that I don't care about?"
+
+This can be easily done using the `git checkout` command.
+
+1. Checkout the `develop` branch and save the local path from the repository root folder in a text editor (*path1 path2 path3*).
+2. Checkout the `master` branch and then call the `git checkout`command as follows:
+
+```
+git checkout develop path1 path2 path3
+```
+Then if you do `git status`, you sell that the file are in the `master` branch commit list. And it is done.
+
+3. Finally, run `git commit -m` for merging the modifications to the specific files or to add the new files to the `master` branch.
+
+
 ### Revert or checkout a commit
 
 ## Useful Commands
