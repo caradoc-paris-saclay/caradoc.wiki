@@ -23,3 +23,7 @@ CARaDOC (Careers and Doctors) is a the name of the University of Paris-Saclay Ph
 ### [Goals](caradoc_goals)
 
 ### [Organizers - Hall of Fame](organizers)
+
+## Services
+
+### [E-mail account & settings](email)
