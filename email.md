@@ -16,5 +16,30 @@ The redirections are managed from the main OVH customer account website:
 
 From their, you add e-mail accounts, change redirection rules and add more space to the e-mail account.
 
+## Setting up the e-mail account on your machine using IMAP
+
+Go to your favorite e-mail client software such as Thunderbird, Outlook or Mail use the following parameters:
+
+- e-mail address: contact@caradoc-paris-saclay.fr
+ 
+- user name: contact@caradoc-paris-saclay.fr
+
+- Password: contact the team 
+
+- Sending server: 
+	- Protocol IMAP
+	- SSL activated
+	- server address: ssl0.ovh.net
+
+- Receiving server:
+	- Protocol SMTP
+	- SSL activated
+	- server address: ssl0.ovh.net
+
+As a **name** for this account (the one used in the e-mails), use: **CARaDOC**
+
+
+
+
 
 
