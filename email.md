@@ -25,7 +25,7 @@ From their, you add e-mail accounts, change redirection rules and add more space
 <a name="imap"></a>
 ## Setting up the e-mail account on your machine using IMAP
 
-Go to your favorite e-mail client software such as Thunderbird, Outlook or Mail use the following parameters:
+Go to your favorite e-mail client software such as Thunderbird, Outlook or Mail. Then add an e-mail account using the following parameters:
 
 - e-mail address: contact@caradoc-paris-saclay.fr
  
