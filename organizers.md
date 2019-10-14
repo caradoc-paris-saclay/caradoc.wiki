@@ -105,6 +105,7 @@ Organizers:
 - Vice-president: Moustapha Diallo
 
 Existing website: www.red.centralesupelec.fr
+
 Existing e-mail address: red@centralesupelec.fr
 
 CentraleSupelec Team:
