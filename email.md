@@ -1,5 +1,10 @@
 # Email account and settings
 
+1. [Introduction & Webmail](#introduction)
+2. [Redirection and setting](#redirection)
+3. [Configure IMAP with an e-mail client](#imap)
+
+<a name="introduction"></a>
 ## Introduction
 
 The e-mail service is associtated to our domain name subciption at OVH. The company provides us with some server space to host our e-mails. To acces the e-mail account online from the internet, use got to:
@@ -8,6 +13,7 @@ The e-mail service is associtated to our domain name subciption at OVH. The comp
 
 The login information are to be collected from the other team members.
 
+<a name="redirection"></a>
 ## Redirections and settings
 
 The redirections are managed from the main OVH customer account website:
@@ -16,6 +22,7 @@ The redirections are managed from the main OVH customer account website:
 
 From their, you add e-mail accounts, change redirection rules and add more space to the e-mail account.
 
+<a name="imap"></a>
 ## Setting up the e-mail account on your machine using IMAP
 
 Go to your favorite e-mail client software such as Thunderbird, Outlook or Mail use the following parameters:
