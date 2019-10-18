@@ -39,7 +39,7 @@ Go to your favorite e-mail client software such as Thunderbird, Outlook or Mail.
 	- server address: ssl0.ovh.net
 
 - Receiving server:
-	- Protocol SMTP
+	- Protocol IMAP (or SMTP)
 	- SSL activated
 	- server address: ssl0.ovh.net
 
