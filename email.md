@@ -25,6 +25,8 @@ From their, you add e-mail accounts, change redirection rules and add more space
 <a name="imap"></a>
 ## Setting up the e-mail account on your machine using IMAP
 
+*Whatever you do, do not use POP protocol! This protocol will erase messages from the server.*
+
 Go to your favorite e-mail client software such as Thunderbird, Outlook or Mail. Then add an e-mail account using the following parameters:
 
 - e-mail address: contact@caradoc-paris-saclay.fr
@@ -39,7 +41,7 @@ Go to your favorite e-mail client software such as Thunderbird, Outlook or Mail.
 	- server address: ssl0.ovh.net
 
 - Receiving server:
-	- Protocol IMAP (or SMTP)
+	- Protocol SMTP
 	- SSL activated
 	- server address: ssl0.ovh.net
 
