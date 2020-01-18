@@ -182,4 +182,4 @@ Then if you do `git status`, you sell that the file are in the `master` branch c
 
 ## Useful Softwares
 
-- [SmartGit](https://www.syntevo.com/smartgit/)
+- [SmartGit](https://www.syntevo.com/smartgit/) (when installing SmartGit, choose "Non commercial use" to use the software for free.)
