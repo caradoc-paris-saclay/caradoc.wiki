@@ -1,8 +1,12 @@
 * [Home](https://github.com/atacs-centralesupelec/jred/wiki/Home)
 * Website
-  * [Git](git)
+  * [Introduction](introduction)
+  * [Git - instal.](git_init)
+  * [Git - How to](git_how_to)
   * [Tree Structure](website_structure)
+  * [Install Jekyll](jekyll_init)
   * [Code: Jekyll-HTML-CSS-JS](code)
+  * [Website preview](website_preview)
 * CARaDOC
   * [History](caradoc_history)
   * [Goals](caradoc_goals)
