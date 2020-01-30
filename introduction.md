@@ -119,8 +119,8 @@ SEO requires to have a web owner account on the main search engine services that
 - Yahoo
 - Yandex
 
-They will then ask you to add some code with a public key in the `<head></head>` section of the website to prove that you are the owner (See the `_include/head.html` file). 
+The account information are on the team google drive (CARaDOC2020>Website>SEO). Do not create sharable view link to keep the data private.
+
+Those companies will then ask you to add some code with a public key in the `<head></head>` section of the website to prove that you are the owner (See the `_include/head.html` file) or at the website root. 
 
 Finally, have a look at the *Jekyll* documentation on SEO, they offer to place a `{% seo %}` tag in the `<head></head>` to do the work for us. Since *GitHub Pages* uses *Jekyll* natively, it is very strongly recommended to follow their instructions. The tag is located in `_layout/default.html` and `_layout/default_en.html` files for instance).
-
-
