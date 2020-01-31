@@ -23,11 +23,11 @@ One very important feature tht we use from *Jekyll* is the `front matter`.
 
 [Jekyll Front Matter Doc](https://jekyllrb.com/docs/front-matter/)
 
-It it the text placed at the top of our `.html` files.
+The `Front Matter` is the text placed at the top of our `.html` files.
 
 ```
 ---
-layout: page_en
+layout: page_event_en
 title: CARaDOC
 permalink: /
 description: CARaDOC is a job fair for PhD Students and youg researchers built by the ATACS, the association of CentraleSupelec's PhD Students and Friends.
@@ -35,4 +35,5 @@ image : "{{ site.baseurl }}/assets/img/caradoc_logo.png"
 
 ---
 ```
-It 
+
+It tells *Jekyll* which layout to chose for this page. The code below the front matter will be inserted where the `{{ content }}` marker is written in the layout file, here called `pagen_event_en(.html)`.
