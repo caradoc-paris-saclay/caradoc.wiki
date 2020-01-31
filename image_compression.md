@@ -1,5 +1,12 @@
-# Image compression
+# Image compression & HTML/CSS
 
+### Embedding images in HTML/CSS
+
+[Have a look at responsive images](http://responsiveimages.org)
+
+### Compressing PNG/JPEG
+
+[A nice article on ImageMagick `convert` and `mogrify` and their options](https://www.smashingmagazine.com/2015/06/efficient-image-resizing-with-imagemagick/)
 
 ### Compressing PDF
 
