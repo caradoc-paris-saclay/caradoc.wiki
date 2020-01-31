@@ -7,6 +7,7 @@
  - [Branches](#branches)
  - [Merging Branches](#merging_branches)
  - [Revert commits](#revert_commit)
+ - [Undo almost anything](#undo_anythin)
 
 <a name="how_to"></a>
 ## How to use Git
@@ -177,6 +178,30 @@ Then if you do `git status`, you sell that the file are in the `master` branch c
 
 <a name="revert_commit"></a>
 ### Revert or checkout a commit
+
+*TODO*
+
+### Undo almost anything
+
+**Undo modifications to a single file**
+
+```
+git checkout -- <bad filename>
+```
+
+It restores the state of the file from the top of the HEAD.
+
+**Reset "local" changes**
+
+`git reset <last good SHA>` or `git reset --hard <last good SHA>`
+
+**Fix last commit message**
+
+`git commit --amend`
+
+**Detailed explanation of the above commands**
+
+[See this awesome tutotrial](https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/)
 
 ## Useful Commands
 
