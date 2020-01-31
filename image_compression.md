@@ -6,6 +6,8 @@
 
 ### Compressing PNG/JPEG
 
+A script called `convert_script.sh` in `assets/img` was written after the following article:
+
 [A nice article on ImageMagick `convert` and `mogrify` and their options](https://www.smashingmagazine.com/2015/06/efficient-image-resizing-with-imagemagick/)
 
 ### Compressing PDF
