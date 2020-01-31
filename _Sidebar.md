@@ -7,6 +7,8 @@
   * [Install Jekyll](jekyll_init)
   * [Code: Jekyll-HTML-CSS-JS](code)
   * [Website preview](website_preview)
+* Design
+	* [Canva.com](canva) 	
 * CARaDOC
   * [History](caradoc_history)
   * [Goals](caradoc_goals)
