@@ -41,6 +41,13 @@ It tells *Jekyll* which layout to chose for this page. The code below the front 
 
 ## CSS
 
+### FrameWork: Bootstrap and SASS
+
+`Bootsrap` is a CSS/JS library that contains a lot of predefined tools and functions meant to simplify web-dev.
+
+`SASS` is like `CSS` with a bit of javascript. For instance in `SASS` it is possible to declare variables in order to re-use them accross the stylesheet. In order to add a `.scss` (SASS) file to the project, you have to link it by changing the extension into `.css`(instead of `.scss`), Jekyll will compile the `SASS` into a regular CSS for you.
+
+
 ### Understanding Selectivity
 
 Selectivity is the order of priority of applications of CSS rules. Rules can be found here:
