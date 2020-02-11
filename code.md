@@ -37,3 +37,26 @@ image : "{{ site.baseurl }}/assets/img/caradoc_logo.png"
 ```
 
 It tells *Jekyll* which layout to chose for this page. The code below the front matter will be inserted where the `{{ content }}` marker is written in the layout file, here called `pagen_event_en(.html)`.
+
+
+## CSS
+
+### Understanding Selectivity
+
+Selectivity is the order of priority of applications of CSS rules. Rules can be found here:
+
+[https://www.w3schools.com/cssref/css_selectors.asp](https://www.w3schools.com/cssref/css_selectors.asp)
+
+### Flex box
+
+In order to tile horizontally or vertically content, one way to to this is to use `Flex boxes`. To align content within `flex boxes` one can use `justify-content` and `align-content`. `flex`  boxes use two perpendicular axes (minor and major axes), `justify-content` aligns items along the major direction and `align-content` along the minor axis.
+
+The axis direction can be changed by using `flex-direction`.
+
+For more information have a look at :
+
+[This very good tutorial by Mozilla](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Basic_Concepts_of_Flexbox)
+
+Or this one under the format of a cheat sheet.
+
+[https://css-tricks.com/snippets/css/a-guide-to-flexbox/](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
