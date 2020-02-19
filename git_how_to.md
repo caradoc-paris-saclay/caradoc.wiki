@@ -8,6 +8,7 @@
  - [Merging Branches](#merging_branches)
  - [Revert commits](#revert_commit)
  - [Undo almost anything](#undo_anythin)
+ - [Remove a file from all repo history](#remove_file_hist)
 
 <a name="how_to"></a>
 ## How to use Git
@@ -202,6 +203,24 @@ It restores the state of the file from the top of the HEAD.
 **Detailed explanation of the above commands**
 
 [See this awesome tutotrial](https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/)
+
+<a name="remove_file_hist"></a>
+### Remove a file from all repo history
+
+See tutorial here:
+
+[https://oscaraperez.com/2014/10/17/purging-files-from-git-history.html](https://oscaraperez.com/2014/10/17/purging-files-from-git-history.html)
+
+Commands are:
+
+```
+git filter-branch --force --index-filter 'git rm -r --cached --ignore-unmatch path/to/target/from/repo/root' --prune-empty --tag-name-filter cat -- --all
+rm -Rf .git/refs/original
+rm -Rf .git/logs
+git gc --aggressive --prune=all
+git push origin --force --all
+git push origin --force --tags
+```
 
 ## Useful Commands
 
