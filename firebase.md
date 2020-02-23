@@ -10,7 +10,7 @@
 <a name="intro"></a>
 ## Introduction
 
-Could we have our own registration platform? Fully customizable and without having to go through a thris party service?
+Could we have our own registration platform? Fully customizable and without having to go through a third party service?
 
 The answer is yes! It requires a cloud service, though. No problem, there are plenty. Some even have free plans, like Firebase, the service we have chosen.
 
