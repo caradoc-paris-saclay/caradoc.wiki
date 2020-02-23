@@ -7,7 +7,7 @@
 - [Automated functions & sending transactional e-mails: Cloud Functions](#cloud_functions)
 - [Credentials](#credentials)
 
-<a name="how_to"></a>
+<a name="intro"></a>
 ## Introduction
 
 Could we have our own registration platform? Fully customizable and without having to go through a thris party service?
@@ -24,10 +24,30 @@ It is thus possible to set up an automated e-mail service using Firebase. The Fi
 
 Link to Firebase: [https://firebase.google.com](https://firebase.google.com)
 
+<a name="firestore"></a>
 ## Firestore
 
-Firestore is our database.
+Firestore is our database. We store all the participants data on it. We also use it to catalog the labs within Paris-Saclay.
 
-The presentation of Firestore is done in another file:
+The rest of the presentation on Firestore is done in another file:
 
 [Firestore](firestore)
+
+<a name="cloud_functions"></a>
+## Cloud Functions
+
+Cloud Functions are used to send transactional e-mails whenever a participant is added to the Firestore database or when a participate updates its data. It provided to participants a feedback so that they know their data have been saved.
+
+The rest of the presentation on Cloud Functions is done in another file:
+
+[Cloud Function](cloud_functions)
+
+<a name="credentials"></a>
+## Credentials
+
+They can be found on our Google Drive and then on Firebase. First check in our Google Drive the `Website > Firebase` folder.
+
+They are two important credentials:
+
+- for Firebase (admin rights used for Cloud Functions)
+- for sending email (the gmail login ID and password)
