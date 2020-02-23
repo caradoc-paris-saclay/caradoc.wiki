@@ -25,8 +25,10 @@ CARaDOC (Careers and Doctors) is a the name of the University of Paris-Saclay Ph
 ## Databse and registration
 
 ### [Firebase - Overview](firebase)
-### [Firebase - Firestore](firebase)
-### [Firebase - Cloud Function](firebase)
+
+### [Firebase - Firestore](firestore)
+
+### [Firebase - Cloud Function](cloud_functions)
 
 ## Design (Colors / Layout / Poster)
 
