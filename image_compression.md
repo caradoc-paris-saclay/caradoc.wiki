@@ -28,6 +28,7 @@ ps2pdf very_large.ps small.pdf
 gs -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dCompatibilityLevel=1.6 -dPDFSETTINGS=/screen -sOutputFile=output.pdf programme_jred.pdf
 ```
 
+
 Tune the dPDFSETTINGS to change the quality of output.pdf.
 
 Available settings are:
