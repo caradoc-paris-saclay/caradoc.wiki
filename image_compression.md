@@ -28,6 +28,17 @@ ps2pdf very_large.ps small.pdf
 gs -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dCompatibilityLevel=1.6 -dPDFSETTINGS=/screen -sOutputFile=output.pdf programme_jred.pdf
 ```
 
+Tune the dPDFSETTINGS to change the quality of output.pdf.
+
+Available settings are:
+
+
+* /screen   (screen-view-only quality, 72 dpi images)
+* /ebook    (low quality, 150 dpi images)
+* /printer  (high quality, 300 dpi images)
+* /prepress (high quality, color preserving, 300 dpi imgs)
+* /default  (almost identical to /screen)
+
 3) online
 
 [https://docupub.com/pdfcompress/](https://docupub.com/pdfcompress/)
