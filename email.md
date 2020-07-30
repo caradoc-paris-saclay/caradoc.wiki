@@ -3,6 +3,7 @@
 1. [Introduction & Webmail](#introduction)
 2. [Redirection and setting](#redirection)
 3. [Configure IMAP with an e-mail client](#imap)
+4. [Other Email Account](#others)
 
 <a name="introduction"></a>
 ## Introduction
@@ -48,6 +49,14 @@ Go to your favorite e-mail client software such as Thunderbird, Outlook or Mail.
 As a **name** for this account (the one used in the e-mails), use: **CARaDOC**
 
 
+<a name="others"></a>
+## Other Email Account
+
+We have a few other gmail accounts:
+
+- caradoc.paris.saclay@gmail.com -> used for online services (firebase / OVH)
+- noreply.caradoc@gmail.com -> used for automated email services
+- caradoc.saclay@gmail.com -> used for Facebook
 
 
 
