@@ -2,9 +2,10 @@
 
 1. [Introduction & Webmail](#introduction)
 2. [Recommended e-mail client](#email_client)
-3. [Configure IMAP with an e-mail client](#imap)
-4. [Redirection and setting](#redirection)
-5. [Other Email Account](#others)
+3. [Automated configuration with eM Client](#configure_emclient)
+4. [Manual IMAP configuration with any e-mail client](#imap)
+5. [Redirection and setting](#redirection)
+6. [Other Email Account](#others)
 
 <a name="introduction"></a>
 ## Introduction
@@ -35,7 +36,7 @@ https://drive.google.com/file/d/1XloQ1UsnJ56l74lKqZyemoHdreuVwzo2/view?usp=shari
 
 Open **eM Client**. Then go to `File > Import`
 <a name="imap"></a>
-## Setting up the e-mail account on your machine using IMAP
+## Manual IMAP configuration with any e-mail client
 
 :rotating_light::rotating_light::rotating_light::rotating_light::rotating_light:
 ```diff
