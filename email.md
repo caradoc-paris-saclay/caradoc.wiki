@@ -36,7 +36,7 @@ https://drive.google.com/file/d/1XloQ1UsnJ56l74lKqZyemoHdreuVwzo2/view?usp=shari
 
 Open **eM Client**. Then go to `File > Import`
 
-<img src="./images/em_client_import_new.png" alt="alt text" width=250>
+<img src="./images/em_client_import.png" alt="alt text" width=250>
 
 Select the importation option "Configuration eM Client (.xml)".
 
