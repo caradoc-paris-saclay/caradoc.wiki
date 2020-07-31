@@ -34,16 +34,21 @@ https://drive.google.com/file/d/1XloQ1UsnJ56l74lKqZyemoHdreuVwzo2/view?usp=shari
 
 2. Load the config file
 
-Open **eM Client**. Then go to `File > Import`
+```diff
++ Open eM Client. Then go to `File > Import`
+```
 
 <img src="./images/em_client_import.png" alt="alt text" width=250>
 
-Select the importation option "Configuration eM Client (.xml)".
+```diff
++ Select the importation option "Configuration eM Client (.xml)".
+```
 
 <img src="./images/em_client_select_xml.png" alt="alt text" width=250>
 
-Find the config file where you have dowloaded it and finish the installation.
-
+```diff
++ Find the config file where you have dowloaded it and finish the installation.
+```
 <a name="imap"></a>
 ## Manual IMAP configuration with any e-mail client
 
