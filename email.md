@@ -1,9 +1,10 @@
 # Email account and settings
 
 1. [Introduction & Webmail](#introduction)
-2. [Redirection and setting](#redirection)
-3. [Configure IMAP with an e-mail client](#imap)
-4. [Other Email Account](#others)
+2. [Recommended e-mail client](#email_client)
+3. [Redirection and setting](#redirection)
+4. [Configure IMAP with an e-mail client](#imap)
+5. [Other Email Account](#others)
 
 <a name="introduction"></a>
 ## Introduction
@@ -13,6 +14,15 @@ The e-mail service is associtated to our domain name subciption at OVH. The comp
 [https://www.ovh.com/fr/mail/](https://www.ovh.com/fr/mail/)
 
 The login information are to be collected from the other team members.
+
+<a name="email_client"></a>
+## Recommended e-mail client
+
+It can be a very good practice to have two e-mail clients on your computer. One for your personal mail and another for you professional e-mails. We often have one default client (Thunderbird, MS Outlook or OSX Mail), but then, with one should we choose as a second client? Here we make you a suggestion.
+
+We recommend the following e-mail client for Windows and Mac:
+
+[https://www.emclient.com](https://www.emclient.com)
 
 <a name="redirection"></a>
 ## Redirections and settings
