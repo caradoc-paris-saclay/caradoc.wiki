@@ -19,7 +19,7 @@ For this got to `Pull Request` and accepte the pull requests.
 ### Firebase / Firestore
 - javscript npm libraries used by firebase
 
-## How to update them
+## How to update them yourself
 
 ### Website
 
