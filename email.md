@@ -2,8 +2,8 @@
 
 1. [Introduction & Webmail](#introduction)
 2. [Recommended e-mail client](#email_client)
-3. [Redirection and setting](#redirection)
-4. [Configure IMAP with an e-mail client](#imap)
+3. [Configure IMAP with an e-mail client](#imap)
+4. [Redirection and setting](#redirection)
 5. [Other Email Account](#others)
 
 <a name="introduction"></a>
@@ -24,21 +24,12 @@ We recommend the following e-mail client for Windows and Mac:
 
 [https://www.emclient.com](https://www.emclient.com)
 
-<a name="redirection"></a>
-## Redirections and settings
-
-The redirections are managed from the main OVH customer account website:
-
-[https://www.ovh.com/auth/?action=gotomanager&from=https://www.ovh.com/fr/&ovhSubsidiary=fr](https://www.ovh.com/auth/?action=gotomanager&from=https://www.ovh.com/fr/&ovhSubsidiary=fr)
-
-From their, you add e-mail accounts, change redirection rules and add more space to the e-mail account.
-
 <a name="imap"></a>
 ## Setting up the e-mail account on your machine using IMAP
 
 **Whatever you do, do not use POP protocol! This protocol will erase messages from the server.**
 
-Go to your favorite e-mail client software such as Thunderbird, Outlook or Mail. Then add an e-mail account using the following parameters:
+Go to your favorite e-mail client software (Thunderbird, Outlook or Mail) or use the above mentioned EM Client. Then, add an e-mail account using the following parameters:
 
 - e-mail address: contact@caradoc-paris-saclay.fr
  
@@ -58,6 +49,14 @@ Go to your favorite e-mail client software such as Thunderbird, Outlook or Mail.
 
 As a **name** for this account (the one used in the e-mails), use: **CARaDOC**
 
+<a name="redirection"></a>
+## Redirections and settings
+
+The redirections are managed from the main OVH customer account website:
+
+[https://www.ovh.com/auth/?action=gotomanager&from=https://www.ovh.com/fr/&ovhSubsidiary=fr](https://www.ovh.com/auth/?action=gotomanager&from=https://www.ovh.com/fr/&ovhSubsidiary=fr)
+
+From their, you add e-mail accounts, change redirection rules and add more space to the e-mail account.
 
 <a name="others"></a>
 ## Other Email Account
