@@ -1,5 +1,11 @@
 # Update packages - github dependabot
 
+## Simplest approach
+
+Accept the pull request proposed by github's dependabot.
+
+For this got to `Pull Request` and accepte the pull requests.
+
 ## What needs to be updated ?
 
 ### Website
