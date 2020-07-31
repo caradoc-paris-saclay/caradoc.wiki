@@ -27,7 +27,10 @@ We recommend the following e-mail client for Windows and Mac:
 <a name="imap"></a>
 ## Setting up the e-mail account on your machine using IMAP
 
-**Whatever you do, do not use POP protocol! This protocol will erase messages from the server.**
+:rotating_light::rotating_light::rotating_light::rotating_light::rotating_light:
+```diff
+- Whatever you do, do not use POP protocol! This protocol will erase messages from the server.
+```
 
 Go to your favorite e-mail client software (Thunderbird, Outlook or Mail) or use the above mentioned EM Client. Then, add an e-mail account using the following parameters:
 
