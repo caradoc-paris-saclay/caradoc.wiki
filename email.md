@@ -24,6 +24,16 @@ We recommend the following e-mail client for Windows and Mac:
 
 [https://www.emclient.com](https://www.emclient.com)
 
+<a name="configure_emclient"></a>
+## Automated configuration with eM Client
+
+1. Download the config file (access required)
+
+https://drive.google.com/file/d/1XloQ1UsnJ56l74lKqZyemoHdreuVwzo2/view?usp=sharing
+
+2. Load the config file
+
+Open **eM Client**. Then go to `File > Import`
 <a name="imap"></a>
 ## Setting up the e-mail account on your machine using IMAP
 
