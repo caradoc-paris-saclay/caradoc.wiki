@@ -177,7 +177,11 @@ Host github.com
 
 You can clone the repository directly from SmartGit or do it from the terminal using the following instructions.
 
-First `cd` to the location where you want to import the repository.
+First `cd` to the location where you want to import the repository. For instance :
+
+```
+cd ~/Documents
+```
 
 Then, just do:
 
