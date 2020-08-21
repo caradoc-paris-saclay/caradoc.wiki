@@ -156,8 +156,6 @@ Host github.com
 
 On **Max OSX**
 
-The `AddKeysToAgent`and `UseKeychain`are required to permanently add the the private keys to the ssh keychain manager between reboots.
-
 ```
 Host *
  AddKeysToAgent yes
@@ -167,8 +165,12 @@ Host github.com
  User your_user_name
  IdentityFile ~/.ssh/github_rsa_username
 ```
+> Technical notes
+>
+> 1) The `AddKeysToAgent`and `UseKeychain`are required to permanently add the the private keys to the ssh keychain manager between reboots.
 
-Note: `IgnoreUnknown UseKeychain` could be added to the **config** file to make a common config file between linux and Mac OSX.
+
+> 2) `IgnoreUnknown UseKeychain` could be added to the **config** file to make a common config file between linux and Mac OSX.
 
 <a name="clone_repo_linux_mac"></a>
 ***4) Clone repository***
