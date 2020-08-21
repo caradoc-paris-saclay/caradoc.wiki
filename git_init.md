@@ -141,7 +141,7 @@ opent config # open a text editor
 ```
 
 
-Now copy-paste the following lines and replace `your_user_name` with your actual github username, the same as the one used when you log in github.com. Also, replace `github_rsa_username` with the name of the file containing your private key:
+Now copy-paste the following lines and replace `your_user_name` with your actual github username, the same as the one used when you log in github.com. Also, replace `github_rsa_username` with the name of the file containing your private key. Then save and close the file.
 
 On **Linux**
 
