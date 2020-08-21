@@ -130,7 +130,7 @@ ssh-add -K ~/.ssh/github_rsa_username
 ---
 **SSH config file**
 
-Then let's create a **config** file to make your life easier. This is particularly usefull if you have several ssh account (or will have other ssh account). Therefore, we will create a config specific for Github. Since we gave a special name to our ssh key pair, this will also provide git with the knowledge of which key to use for the connection. From experience, such config files are especially useful under Mac OSX.
+Then let's create a **config** file to make your life easier. This is particularly usefull if you have several ssh accounts (or will have other ssh accounts). Therefore, we will create a config specific for Github. Since we gave a special name to our ssh key pair, **this will also provide git with the knowledge of which key to use for the connection**. From experience, such config files are especially useful under Mac OSX.
 
 First, let's make sure that a config file exists.
 
