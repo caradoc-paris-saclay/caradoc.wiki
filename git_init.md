@@ -93,7 +93,7 @@ To copy to the clipboard, you can either open the public key file in a graphic t
 pbcopy < ~/.ssh/github_rsa_username.pub
 ```
 
-Now, go to the section [Add the public ssh key to Github](#adding_ssh_github) before proceeding to the next session.
+Now, go to the section [Add the public ssh key to Github](#adding_ssh_github) **before proceeding to the next session**.
 
 <a name="config_ssh_linux_mac"></a>
 **3) Setting up an ssh config for the project**
