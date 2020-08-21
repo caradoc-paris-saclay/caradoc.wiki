@@ -6,7 +6,7 @@
 2. [Working with ssh](#working_ssh)
  - [Linux & Mac OSX](#linux_max)
  - [Windows](#windows)
- - [Adding the public ssh key to Github](adding_ssh_github)
+ - [Adding the public ssh key to Github](#adding_ssh_github)
  - [Switching from HTML to SSH](#switching_html_ssh)
 
 <a name="downloading_repo"></a>
@@ -55,6 +55,7 @@ Then proceed to create one using the following commands :
 mkdir ~/.ssh
 chmod 700 ~/.ssh
 ```
+The `chmod 700` command is to make sure that you are the owner of the folder and can access its content later using `git` or `ssh` commands.
 
 <a name="setup_ssh_linux_mac"></a>
 **2) Generate and link ssh keys with your Github account**
@@ -72,7 +73,7 @@ Then let's create a private/public ssh key pair using the rsa encryption:
 # this is just a naming convention for your machine
 ssh-keygen -t rsa -b 4096 -f github_rsa_username
 ```
-You will be asked to enter a *passphrase*. This *passphrase* is independent of your Gihub account and of you computer login password. It is meant only to unlock the access to the ssh private key.
+You will be asked to enter a **passphrase**. This **passphrase** can be whaterver you want. To not forget it, we would recommend using your github password or you computer password. It is meant only to unlock the access to the ssh private key.
 
 Now you should have a couple of ssh keys:
 
@@ -89,7 +90,7 @@ Now, let's copy the public key to your clipboard and let's add it to your github
 To copy to the clipboard, you can either open the public key file in a graphic text editor, or use the following command if `pbcopy`is installed :
 
 ```
-pbcopy < ~/.ssh/github_rsa_username
+pbcopy < ~/.ssh/github_rsa_username.pub
 ```
 
 Now, go to the section [Add the public ssh key to Github](#adding_ssh_github) before proceeding to the next session.
@@ -122,7 +123,7 @@ ssh-add ~/.ssh/github_rsa_username
 On **Max OSX**
 
 ```
-ssh-add -K ssh-add ~/.ssh/github_rsa_username
+ssh-add -K ~/.ssh/github_rsa_username
 
 ```
 
