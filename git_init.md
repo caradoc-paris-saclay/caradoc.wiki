@@ -195,6 +195,8 @@ If you want to change the repository folder name, you can use:
 git clone git@github.com:atacs-centralesupelec/caradoc.git folder_name
 ```
 
+The setup is now over.
+
 <a name="windows"></a>
 ### Windows
 
