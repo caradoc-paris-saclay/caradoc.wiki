@@ -248,7 +248,7 @@ The link should have taken you to the *SSH and GPG keys* menu of your github.com
  
 And it is done.
 
-Links to :
+**Now you can resume your Git setup by following the links below**
 
 - [Linux and Mac OSX  - Step 3: "Seting up an ssh config"](#config_ssh_linux_mac)
 - [Windows - Step 3: "Clone repository"](#clone_repo_windows)
