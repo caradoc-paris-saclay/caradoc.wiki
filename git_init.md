@@ -240,7 +240,7 @@ Make sure you have followed the steps from the previous section (at least the en
 
 1) In order to add the public key to your Github account follow this link :
 
-[Github ssh user settings](Then go to https://github.com/settings/keys) 
+[Github ssh user settings](https://github.com/settings/keys) 
 
 The link should have taken you to the *SSH and GPG keys* menu of your github.com account.
 
