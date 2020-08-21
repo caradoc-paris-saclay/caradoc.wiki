@@ -16,7 +16,13 @@ git clone git@github.com:atacs-centralesupelec/caradoc.git
 ```
 
 <a name="working_ssh"></a>
-## Working with ssh
+## Working with SSH
+
+Working with ssh for a github project will make your life easier on the long run. 
+
+Every time you exchange data with the server, you will need to enter your Github credentials unless you use SSH (like with `git pull` or `git push` for those who know git already). 
+
+SSH is an autentification tool used to connect a local machine (your computer) to a remote machine (Github servers) without requiring you to enter you password.
 
 <a name="linux_max"></a>
 ### Linux & Mac OSX
