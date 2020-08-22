@@ -93,7 +93,6 @@ Open Finder, go to your Downloads directory and right-click on the file called *
 
 <p style="display: table-cell; vertical-align: middle">
 	<img src="./images/terminal_preferences.png" alt="Terminal Preferences" style="width:49%; top:0%; position:relative;"/>
-
 	<img src="./images/terminal_set_default_theme.png" alt="Set Default Terminal Theme" width="49%"/>	
 </p>
 
