@@ -27,6 +27,8 @@ CARaDOC (Careers and Doctors) is a the name of the University of Paris-Saclay Ph
 
 ### Beginner
 
+#### [(optional) Change Mac Terminal Theme](mac_terminal_theme)
+
 #### [Git - *How to* and best practice](git_how_to)
 
 #### [Tree structure of the website](website_structure)
