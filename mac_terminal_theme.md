@@ -45,8 +45,13 @@ Open Finder, go to your Downloads directory and right-click on the file called *
 ### Manual install
 
 ### Step 3: Set Terminal Theme as Default
-
-<div style="position:relative; vertical-align: middle">
-	<img src="./images/terminal_preferences.png" alt="Terminal Preferences" style="height:100px; top:50%; position:relative; margin-top: -125px;  position: absolute;"/>
-	<img src="./images/terminal_set_default_theme.png" alt="Set Default Terminal Theme" style="height:250px; position:relative; margin-left: 150px"/>
-</div>
+<table>
+<tr>
+<td vlign="center">
+<img src="./images/terminal_preferences.png" alt="Terminal Preferences" style="height:100px;"/>
+</td>
+<td>
+<img src="./images/terminal_set_default_theme.png" alt="Set Default Terminal Theme" style="height:250px; position:relative; margin-left: 150px"/>
+</td><
+/tr>
+</table>
