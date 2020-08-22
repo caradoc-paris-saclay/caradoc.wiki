@@ -4,25 +4,44 @@ In this wiki, you will find historical and technical information about the job f
 
 CARaDOC (Careers and Doctors) is a the name of the University of Paris-Saclay PhD job fair, previously know as JRED (born within CentraleSupelec).
 
-## Website
+## Services
 
-### [Introduction](introduction)
+> This section is for all Caradockers. We share here tools and tips to help with the association workflow.
 
-### [Git - Installation](git_init)
+### [E-mail account & settings](email)
 
-### [Git - *How to* and best practice](git_how_to)
 
-### [Tree structure of the website](website_structure)
+# Website
 
-### [Install Jekyll](jekyll_init)
+> Working on github using git requires to perform a few configuration steps to make your workflow seamless.
+
+## Setting up the project
+
+#### [Git - Installation](git_init)
+
+#### [Install Jekyll](jekyll_init)
+
+## Guides for developper
+
+#### [Introduction](introduction)
+
+### Beginner
+
+#### [Git - *How to* and best practice](git_how_to)
+
+#### [Tree structure of the website](website_structure)
+
+### Intermediate
 
 ### [Code: Jekyll - HTML - CSS - Javascript](code)
 
-### [Website preview in social media (HTML)](website_preview)
+### Advanced
 
-### [Image compression](image_compression)
+#### [Website preview in social media (HTML)](website_preview)
 
-### [Update packages - git dependabot](update_package)
+#### [Image compression](image_compression)
+
+#### [Update packages - git dependabot](update_package)
 
 ## Databse and registration
 
@@ -44,6 +63,4 @@ CARaDOC (Careers and Doctors) is a the name of the University of Paris-Saclay Ph
 
 ### [Organizers - Hall of Fame](organizers)
 
-## Services
 
-### [E-mail account & settings](email)

@@ -172,7 +172,7 @@ Host github.com
 
 > 2) `IgnoreUnknown UseKeychain` could be added to the **config** file to make a common config file between linux and Mac OSX.
 
-**The setup is now over. Proceed to the next section if you have not cloned the repository yet.**
+**The setup is now over. Proceed to the next section, *Clone Repository*, if you have not cloned the repository yet.**
 
 <a name="clone_repo_linux_mac"></a>
 ***4) Clone repository***
