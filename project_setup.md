@@ -4,6 +4,8 @@
 
 1. [To the Reader](#intro)
 2. [Jekyll](#jekyll)
+3. [Git](#git)
+4. [Setting up git environment](#git_env)
  - [Linux & Mac OSX](#linux_max)
  - [Windows](#windows)
  - [Adding the public ssh key to Github](#adding_ssh_github)
@@ -72,4 +74,6 @@ bundle exec jekyll serve
 > 
 > To see the changes, first you have to save the modifications, then wait a few seconds, then refresh your browser. 
 
+## Git
 
+### Installation
