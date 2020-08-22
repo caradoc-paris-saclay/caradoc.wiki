@@ -17,9 +17,9 @@ CARaDOC (Careers and Doctors) is a the name of the University of Paris-Saclay Ph
 
 ## Setting up the project
 
-#### [Git - Installation](git_init)
+> Guidelines to get started and to be ready to contribute to the project. It could take up to 1h to set up everything properly.
 
-#### [Install Jekyll](jekyll_init)
+#### [Guide to get started](project_setup)
 
 ## Guides for developper
 
