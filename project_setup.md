@@ -15,9 +15,6 @@
 
 This guide is for those who want to:
 
-<style type="text/css">
-    ol { list-style-type: numeric; }
-</style>
 1. Launch the website locally on their machine (step **a**)
 2. Edit the source code (steps **b**,**c** and **d**)
 
@@ -50,7 +47,7 @@ In this guide, we will show you how you to:
 
 On Mac, the default terminal is an ugly black on white. We propose here a quick modification of the layout to make it look like the following picture.
 
-![Image of Solarized Terminal](solarized_terminal_osx.png)
+![Image of Solarized Terminal](./images/solarized_terminal_osx.png)
 
 #### Step 1: Text Look
 
