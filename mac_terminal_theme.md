@@ -44,7 +44,23 @@ Open Finder, go to your Downloads directory and right-click on the file called *
 
 ### Manual install
 
+In case the config file didn't work, you can create the theme by hand. Then use the following color setting:
+
+* background: #022B36
+* text: #839496
+* bold: #93A1A1
+* selection: #EEE8D5
+* cursor: #657B83
+
+
 ### Step 3: Set Terminal Theme as Default
+
+As shown on the pictures, the steps are:
+
+1. Go to Terminal > Preferencs
+2. Select the theme and click on `Default`
+3. Close the window
+
 <table>
 <tr>
 <td vlign="top">
