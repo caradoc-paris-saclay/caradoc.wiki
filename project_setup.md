@@ -14,6 +14,7 @@
 	- [Cloning the repository](#cloning_repo)
 	- [Launching the website](#serving_website)
 	- [Commit and Push](#commit_and_push)
+	- [Going Further](#going_further)
 
 <a name="intro"></a>
 ## To the Reader
@@ -338,13 +339,13 @@ Then follow the steps in the software.
 
 #### Or with the Terminal 
 
-First `cd` to the location where you want to import the repository. For instance we chose to clone the repository into the `Documents` folder :
+First `cd` to the location where you want to import the repository. For instance we chose to clone the repository into the `Documents` folder:
 
 ```bash
 cd ~/Documents
 ```
 
-Then, just do:
+By default, the repository will be cloned in a folder called `caradoc`. If the name is ok for you, then just do:
 
 ```
 git clone git@github.com:atacs-centralesupelec/caradoc.git
@@ -366,9 +367,9 @@ bundle install
 bundle exec jekyll serve
 ```
 
-`bundle install` is for downloading all the gems used by jekyll to build the website and do cool things.
+>`bundle install` is for downloading all the gems used by jekyll to build the website and do cool things.
 
-`bundle exec jekyll serve` is for building and the website and allowing you to see it locally on your machine.
+>`bundle exec jekyll serve` is for building and the website and allowing you to see it locally on your machine.
 
 > The modification are automatically incorporated in the local website while the the command `bundle exec jekyll serve` is running. 
 > 
@@ -380,11 +381,11 @@ bundle exec jekyll serve
 To share your modifications, you will need to use the `git commit` and `git push` commands.
 
 ```diff
-- Before we jump in using them, read the whole text below to understand the consequences.
+- Before we jump in using commit and push, read the whole text below to understand the consequences.
 ```
 
 #### Remark about the source code
-The git project is split in paralell sub-projects called *branches* in git. Branches are folders containing alternative versions of the source code. The main branch is the `master` branch. It contains the code that is published on the internet. Other branches are for development of new features and can have whatever names. 
+The git project is split in paralell sub-projects called *branches* in git. Branches are folders containing alternative versions of the source code. The main branch is the `master` branch. It contains the code that is published on the internet. Other branches are for development of new features and can have any names except master. 
 
 ```diff
 - Be careful when you modify the master branch!
@@ -399,6 +400,74 @@ The git project is split in paralell sub-projects called *branches* in git. Bran
 
 Committing your change will add to your local git logs the modifications that you have made. See commits like milestones or checkpoints. 
 
+In order to execute `git` commands you must first `cd` into your project folder. For instance, if you have clonned the repository in the folder `caradoc` located in your `Documents`, use:
+
+```bash
+cd ~/Documents/caradoc
+```
+
+> Git command can be executed anywhere inside the project folder (i.e. `~/Documents/caradoc/sub_folder`). 
+
+Then make sure that your have saved your changes in the files that you have modified.
+
+To check fich files have been modified use:
+
+```bash
+git status
+```
+
+It will display the name of the branch and the files that have been modified.
+
+To add files to the commit use:
+
+```bash
+git add file1 file2 ... fileN
+```
+
+Then to commit them
 
 
+```bash
+git commit -m "I have added a new feature for doing something"
+```
+
+> The `-m` option means `message` it is mandatory to add a message to your commit. This message is public and will show up in the logs.
+> 
+> If the files are already "tracked' by git, then you can use the option `-a` meaning `all` for adding all the modified files to the commit.
+> 
+
+#### Push
+
+Now, the modifications only live on your machine. In order to share them, you have to send them to GitHub using:
+
+```bash
+git push
+```
+
+#### Summary
+
+Workflow
+
+```bash
+git status
+git add file1 file2
+git commit -m "updated this feature"
+git push
+```
+
+or, to **add all the modified tracked** files and commit:
+
+```bash
+git status
+git commit -a -m "updated this feature"
+git push
+```
+
+<a name="going_further"></a>
 ### Going Further
+
+To go futher, explore the other section on the wiki.
+
+We strongly advise you to start with :
+
+#### [Introduction](introduction)
