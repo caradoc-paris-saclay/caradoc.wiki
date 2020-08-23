@@ -384,6 +384,10 @@ To share your modifications, you will need to use the `git commit` and `git push
 - Before we jump in using commit and push, read the whole text below to understand the consequences.
 ```
 
+**TL;DR**
+
+[Jump to Summary](#commit_push_summary)
+
 #### Remark about the source code
 The git project is split in paralell sub-projects called *branches* in git. Branches are folders containing alternative versions of the source code. The main branch is the `master` branch. It contains the code that is published on the internet. Other branches are for development of new features and can have any names except master. 
 
@@ -444,6 +448,7 @@ Now, the modifications only live on your machine. In order to share them, you ha
 git push
 ```
 
+<a name="commit_push_summary"></a>
 #### Summary
 
 Workflow
