@@ -473,6 +473,6 @@ git push
 
 To go futher, explore the other sections on the wiki.
 
-We strongly advise you to start with :
+We strongly advise you to start with:
 
 #### [Introduction](introduction)
