@@ -8,7 +8,7 @@
 4. [Autentification: Connecting to GitHub with SSH](#github_ssh)
 	- [Linux & Mac OSX](#linux_max)
 	- [Windows](#windows)
-	- [Adding the public ssh key to Github](#adding_ssh_github)
+	- [Adding the public ssh key to Github](#add_ssh_key_github)
 5. [SmartGit](#smartgit)
 6. [First contribution](#first_contrib)
 	- [Cloning the repository](#cloning_repo)
