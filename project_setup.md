@@ -326,13 +326,13 @@ In this section you will learn how to access the source code and how to share yo
 <a name="cloning_repo"></a>
 ### Cloning the repository
 
-You can clone the repository directly from SmartGit or do it from the terminal using the following instructions.
+You can clone the repository directly from **SmartGit** or you can do it from the **terminal** using the following instructions.
 
 #### With SmartGit
 
-Open SmartGit, the from the menu Repository select Clone.
+Open SmartGit, then from the menu **Repository** select **Clone**.
 
-The repository URL is: `git@github.com:atacs-centralesupelec/caradoc.git`
+You will be asked the repository URL which is: `git@github.com:atacs-centralesupelec/caradoc.git`
 
 Then follow the steps in the software.
 
@@ -340,7 +340,7 @@ Then follow the steps in the software.
 
 First `cd` to the location where you want to import the repository. For instance we chose to clone the repository into the `Documents` folder :
 
-```
+```bash
 cd ~/Documents
 ```
 
@@ -359,7 +359,7 @@ git clone git@github.com:atacs-centralesupelec/caradoc.git folder_name
 <a name="serving_website"></a>
 ### Launching the website
 
-You will need only to run two commands:
+To launch a copy of the website locally on your machine (i.e. it is not the version published on GitHub but the one corresponding to the code on your machine) you will need only to run two commands:
 
 ```bash
 bundle install
@@ -377,6 +377,12 @@ bundle exec jekyll serve
 <a name="commit_and_push"></a>
 ### Commit and Push
 
+To share your modifications, you will need to use the `git commit` and `git push` commands.
+
+```diff
+- Before we jump in using them, read the whole text below to understand the consequences.
+```
+
 #### Remark about the source code
 The git project is split in paralell sub-projects called *branches* in git. Branches are folders containing alternative versions of the source code. The main branch is the `master` branch. It contains the code that is published on the internet. Other branches are for development of new features and can have whatever names. 
 
@@ -384,3 +390,15 @@ The git project is split in paralell sub-projects called *branches* in git. Bran
 - Be careful when you modify the master branch!
 ```
 
+#### Commit
+
+```diff
++ Let's imagine that you have found something to change and that you have made sure
++ that this will not break the original website.
+```
+
+Committing your change will add to your local git logs the modifications that you have made. See commits like milestones or checkpoints. 
+
+
+
+### Going Further
