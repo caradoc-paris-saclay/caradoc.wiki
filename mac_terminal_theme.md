@@ -30,6 +30,10 @@ EOM
 echo -e "$VAR$(cat ~/.bash_profile)" > ~/.bash_profile
 ```
 
+Now the terminal should look like this:
+
+![Terminal After Having changed the Font](./images/terminal_font_changed.png)
+
 ### Step 2: Background Look
 
 ### Easy install

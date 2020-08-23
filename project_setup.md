@@ -11,6 +11,9 @@
  - [Adding the public ssh key to Github](#adding_ssh_github)
 5. [SmartGit](#smartgit)
 6. [First contribution](#first_contrib)
+ - [Linux & Mac OSX](#linux_max)
+ - [Windows](#windows)
+- [Adding the public ssh key to Github](#adding_ssh_github)
 
 <a name="intro"></a>
 ## To the Reader
@@ -291,6 +294,8 @@ Make sure you have followed the steps from the previous section (at least the en
 The link should have taken you to the *SSH and GPG keys* menu of your github.com account.
 
 2) Click on the link `New SSH Key`and paste the public key inside the **Key** box, add a **Title** (it can be the file name) and click on `Add SSH Key`.
+
+ <img width="500px" src="./images/new_ssh_key_view.png">
  
 And it is done.
 
