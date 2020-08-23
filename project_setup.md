@@ -11,9 +11,9 @@
  - [Adding the public ssh key to Github](#adding_ssh_github)
 5. [SmartGit](#smartgit)
 6. [First contribution](#first_contrib)
- - [Linux & Mac OSX](#linux_max)
- - [Windows](#windows)
-- [Adding the public ssh key to Github](#adding_ssh_github)
+ - [Cloning the repository](#cloning_repo)
+ - [Launching the website](#serving_website)
+ - [Commit and Push](#commit_and_push)
 
 <a name="intro"></a>
 ## To the Reader
@@ -102,8 +102,9 @@ If you already have added an ssh key to you github.com account, then you can pro
 Steps :
 
 1. [Check is `~/.ssh` exist](#check_ssh_linux_mac)
-2. [Generate and link ssh keys with your Github account](#setup_ssh_linux_mac)
+2. [Generate ssh key](#setup_ssh_linux_mac)
 3. [Seting up an ssh config](#config_ssh_linux_mac)
+4. [Link ssh keys with your Github account](#add_ssh_key_github)
 
 <a name="check_ssh_linux_mac"></a>
 **1) Check is `~/.ssh` exist**
@@ -161,8 +162,6 @@ To copy to the clipboard, you can either open the public key file in a graphic t
 ```
 pbcopy < ~/.ssh/github_rsa_username.pub
 ```
-
-Now, go to the section [Add the public ssh key to Github](#adding_ssh_github) **before proceeding to the next session**.
 
 <a name="config_ssh_linux_mac"></a>
 **3) Setting up an ssh config for the project**
@@ -241,7 +240,7 @@ Host github.com
 
 > 2) `IgnoreUnknown UseKeychain` could be added to the **config** file to make a common config file between linux and Mac OSX.
 
-**The setup is now over. Proceed to the next section, *Clone Repository*, if you have not cloned the repository yet.**
+**Now, go to the section [Add the public ssh key to Github](#add_ssh_key_github)**
 
 <a name="windows"></a>
 ### Windows
@@ -280,9 +279,9 @@ When you get to the following window, set you `passphrase`. This `passphrase` is
 
 Then select with your mouse the content inside the main box called `Public key for pasting into OpenSSH authorized_keys file:`. Then `right-click` to open a drop down menu and select `copy`.
 
-Now, to add this public key to you Github account, go to the next section [Add the public ssh key to Github](#adding_ssh_github).
+Now, to add this public key to you Github account, go to the next section [Add the public ssh key to Github](#add_ssh_key_github).
 
-<a name="adding_ssh_github"></a>
+<a name="add_ssh_key_github"></a>
 ### Adding the public ssh key to Github
 
 Make sure you have followed the steps from the previous section (at least the end of step 2.)
@@ -297,12 +296,9 @@ The link should have taken you to the *SSH and GPG keys* menu of your github.com
 
  <img width="500px" src="./images/new_ssh_key_view.png">
  
-And it is done.
+Now, your machine and GitHub servers will be able to communicate via SSH.
 
-**Now you can resume your Git setup by following the links below**
-
-- [Linux and Mac OSX  - Step 3: "Seting up an ssh config"](#config_ssh_linux_mac)
-- [Windows - Step 3: "Clone repository"](#clone_repo_windows)
+**The setup is now over. Proceed to the next section, *Clone Repository*, if you have not cloned the repository yet.**
 
 <a name="smartgit"></a>
 ## SmartGit
@@ -325,6 +321,9 @@ To download and install Smartgit follow this link:
 <a name="first_contrib"></a>
 ## First Contribution
 
+In this section you will learn how to access the source code and how to share your modifications.
+
+<a name="cloning_repo"></a>
 ### Cloning the repository
 
 You can clone the repository directly from SmartGit or do it from the terminal using the following instructions.
@@ -357,6 +356,7 @@ If you want to change the repository folder name, you can use:
 git clone git@github.com:atacs-centralesupelec/caradoc.git folder_name
 ```
 
+<a name="serving_website"></a>
 ### Launching the website
 
 You will need only to run two commands:
@@ -374,7 +374,13 @@ bundle exec jekyll serve
 > 
 > To see the changes, first you have to save the modifications, then wait a few seconds, then refresh your browser. 
 
+<a name="commit_and_push"></a>
 ### Commit and Push
 
+#### Remark about the source code
+The git project is split in paralell sub-projects called *branches* in git. Branches are folders containing alternative versions of the source code. The main branch is the `master` branch. It contains the code that is published on the internet. Other branches are for development of new features and can have whatever names. 
 
+```diff
+- Be careful when you modify the master branch!
+```
 
