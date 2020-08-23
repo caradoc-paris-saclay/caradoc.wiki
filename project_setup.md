@@ -14,7 +14,7 @@
 	- [Cloning the repository](#cloning_repo)
 	- [Launching the website](#serving_website)
 	- [Commit and Push](#commit_and_push)
-	- [Going Further](#going_further)
+7. [Going Further](#going_further)
 
 <a name="intro"></a>
 ## To the Reader
@@ -469,7 +469,7 @@ git push
 ```
 
 <a name="going_further"></a>
-### Going Further
+## Going Further
 
 To go futher, explore the other section on the wiki.
 
