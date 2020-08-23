@@ -18,9 +18,9 @@ First of all, thank you for joining us in this exciting journey that is web deve
 <a name="how_came_to_be"></a>
 ### How this website came to be (can be skipped)
 
-Originally this project had been created out of an accident with a website-builder online service that refuses to give us back our data after a premieu free trial session. Disgusted by their bad business manners and pushed by our trust in our capabilities to do better ourselves, we started building this website.
+Originally this project had been created out of an accident with a website-builder online service that refuses to give us back our data after a premium free trial session. Disgusted by their bad business manners and pushed by our trust in our capabilities to do better ourselves, we started building this website.
 
-We found a great solution using github pages (free) and a internet dns service (paying for internet domain name).
+We found a great solution using github pages (free) and an internet dns service (paying for internet domain name).
 
 Since then, CARaDOCKers our in charge of developping and maintaining the website.
 
