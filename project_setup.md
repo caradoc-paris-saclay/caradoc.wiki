@@ -471,7 +471,7 @@ git push
 <a name="going_further"></a>
 ## Going Further
 
-To go futher, explore the other section on the wiki.
+To go futher, explore the other sections on the wiki.
 
 We strongly advise you to start with :
 
