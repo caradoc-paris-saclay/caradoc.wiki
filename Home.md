@@ -19,7 +19,7 @@ CARaDOC (Careers and Doctors) is a the name of the University of Paris-Saclay Ph
 
 > Guidelines to get started and to be ready to contribute to the project. It could take up to 1h to set up everything properly.
 
-#### [Guide to get started](project_setup)
+#### [Guide to get started](getting_started)
 
 ## Guides for developper
 
