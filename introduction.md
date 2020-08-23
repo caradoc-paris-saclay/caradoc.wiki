@@ -13,7 +13,7 @@
 <a name="general_guidelines"></a>
 ## General Guidelines For Developers
 
-First of all, thank you for joining us in this exciting exercice that is web development.
+First of all, thank you for joining us in this exciting journey that is web development.
 
 <a name="how_came_to_be"></a>
 ### How this website came to be (can be skipped)
