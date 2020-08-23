@@ -6,14 +6,14 @@
 2. [Jekyll](#jekyll)
 3. [Git](#git)
 4. [Autentification: Connecting to GitHub with SSH](#github_ssh)
- - [Linux & Mac OSX](#linux_max)
- - [Windows](#windows)
- - [Adding the public ssh key to Github](#adding_ssh_github)
+	- [Linux & Mac OSX](#linux_max)
+	- [Windows](#windows)
+	- [Adding the public ssh key to Github](#adding_ssh_github)
 5. [SmartGit](#smartgit)
 6. [First contribution](#first_contrib)
- - [Cloning the repository](#cloning_repo)
- - [Launching the website](#serving_website)
- - [Commit and Push](#commit_and_push)
+	- [Cloning the repository](#cloning_repo)
+	- [Launching the website](#serving_website)
+	- [Commit and Push](#commit_and_push)
 
 <a name="intro"></a>
 ## To the Reader

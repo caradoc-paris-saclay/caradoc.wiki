@@ -13,16 +13,16 @@
 <a name="general_guidelines"></a>
 ## General Guidelines For Developers
 
-First of all, thank you for joining us in this exciting exercice that is web development.
+First of all, thank you for joining us in this exciting journey that is web development.
 
 <a name="how_came_to_be"></a>
 ### How this website came to be (can be skipped)
 
-Originally this project had been created out of an accident with a website-builder online service that refuses to give us back our data after a premieu free trial session. Disgusted by their bad business manners and pushed by our trust in our capabilities to do better ourselves, we started building this website.
+Originally this project had been created out of an accident with a website-builder online service that refuses to give us back our data after a premium free trial session. Disgusted by their bad business manners and pushed by our trust in our capabilities to do better ourselves, we started building this website.
 
-We found a great solution using github pages (free) and a internet dns service (paying for internet domain name).
+We found a great solution using github pages (free) and an internet dns service (paying for internet domain name).
 
-Since then, CARaDOCKers our in charge of developping and maintaining the website.
+Since then, CARaDOCKers are in charge of developing and maintaining the website.
 
 <a name="what_made_of"></a>
 ### What is the website made of?
@@ -33,7 +33,7 @@ First of all, the three main languages for Web Dev are most likely:
 - CSS
 - Javascript (JS)
 
-However, since we are on GitHub, we also use Jekyll a Ruby On Rails software. It was thought as a way for bloggers to quickly write some text in Markdown files to fill their blog and not care about the rest. Jekyll would then take the markdown and tralsate it in a nive looking website, using the three languages above to make it readable by web browsers.
+However, since we are on GitHub, we also use Jekyll a Ruby On Rails software. It was thought as a way for bloggers to quickly write some text in Markdown files to fill their blog and not care about the rest. Jekyll would then take the markdown and tralsate it in a nice looking website, using the three languages above to make it readable by web browsers.
 
 However, since we want to add nice features to our website, like animations, menus logos, documents, etc. we have added our own HTML, CSS and JS files to our Jekyll project and Jekyll is able to process it.
 
@@ -70,7 +70,7 @@ See for more information:
 <a name="add_and_deliver"></a>
 ### How to add code and deliver it online?
 
-We use Git and SSH, eitheir from the command line, or through a graphic interface (such as *SmartGit* or *GitHub Desktop*) to do it.
+We use Git and SSH, either from the command line, or through a graphic interface (such as *SmartGit* or *GitHub Desktop*) to do it.
 
 The idea, as for any collaborative project, is to keep a **master** branch clean. This **master** branch is set as the branch used by *GitHub* to create the website ([for more see the the official documentation](https://help.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)).
 
@@ -119,7 +119,12 @@ SEO requires to have a web owner account on the main search engine services that
 - Yahoo
 - Yandex
 
-The account information are on the team google drive (CARaDOC2020>Website>SEO). Do not create sharable view link to keep the data private.
+The account information are on the team google drive (CARaDOC2020>Website>SEO). 
+
+```diff
+- Do not create sharable link, and do not publish it on this wiki 
+- (which is public) in order to keep the data private.
+```
 
 Those companies will then ask you to add some code with a public key in the `<head></head>` section of the website to prove that you are the owner (See the `_include/head.html` file) or at the website root. 
 
