@@ -16,7 +16,7 @@ The answer is yes! It requires a cloud service, though. No problem, there are pl
 
 [Firebase](https://firebase.google.com) is a Google service that provides for free the capacity to store data online and do automated operations on the data collected.
 
-There exists two database service. The legacy Realtime Database, and the more recent Firestore service. Firestore is programmed to supersed Realtime so we will only be using and talking about Firestore.
+There exists two database service. The legacy Realtime Database, and the more recent Firestore service. Firestore is programmed to supersede Realtime so we will only be using and talking about Firestore.
 
 The idea here, is that we can have a static website with some javascript and the javascript send informaiton to the Firebase server. Firebase can filter requests to check for the sender's credentials through a set of rules. Then the server store or send data depending on the query.
 
