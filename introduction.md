@@ -119,7 +119,11 @@ SEO requires to have a web owner account on the main search engine services that
 - Yahoo
 - Yandex
 
-The account information are on the team google drive (CARaDOC2020>Website>SEO). Do not create sharable view link to keep the data private.
+The account information are on the team google drive (CARaDOC2020>Website>SEO). 
+
+```diff
+Do not create sharable link, and do not publish it on this wiki (which is public) in order to keep the data private.
+```
 
 Those companies will then ask you to add some code with a public key in the `<head></head>` section of the website to prove that you are the owner (See the `_include/head.html` file) or at the website root. 
 
