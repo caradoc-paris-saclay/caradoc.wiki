@@ -22,7 +22,7 @@ Originally this project had been created out of an accident with a website-build
 
 We found a great solution using github pages (free) and an internet dns service (paying for internet domain name).
 
-Since then, CARaDOCKers our in charge of developping and maintaining the website.
+Since then, CARaDOCKers are in charge of developing and maintaining the website.
 
 <a name="what_made_of"></a>
 ### What is the website made of?
