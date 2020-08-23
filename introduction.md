@@ -33,7 +33,7 @@ First of all, the three main languages for Web Dev are most likely:
 - CSS
 - Javascript (JS)
 
-However, since we are on GitHub, we also use Jekyll a Ruby On Rails software. It was thought as a way for bloggers to quickly write some text in Markdown files to fill their blog and not care about the rest. Jekyll would then take the markdown and tralsate it in a nive looking website, using the three languages above to make it readable by web browsers.
+However, since we are on GitHub, we also use Jekyll a Ruby On Rails software. It was thought as a way for bloggers to quickly write some text in Markdown files to fill their blog and not care about the rest. Jekyll would then take the markdown and tralsate it in a nice looking website, using the three languages above to make it readable by web browsers.
 
 However, since we want to add nice features to our website, like animations, menus logos, documents, etc. we have added our own HTML, CSS and JS files to our Jekyll project and Jekyll is able to process it.
 
@@ -70,7 +70,7 @@ See for more information:
 <a name="add_and_deliver"></a>
 ### How to add code and deliver it online?
 
-We use Git and SSH, eitheir from the command line, or through a graphic interface (such as *SmartGit* or *GitHub Desktop*) to do it.
+We use Git and SSH, either from the command line, or through a graphic interface (such as *SmartGit* or *GitHub Desktop*) to do it.
 
 The idea, as for any collaborative project, is to keep a **master** branch clean. This **master** branch is set as the branch used by *GitHub* to create the website ([for more see the the official documentation](https://help.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)).
 
