@@ -147,3 +147,7 @@ Therefore, we can't have two documents in `participants` for the same e-mail add
 ### Laboratories
 
 This collection is open to all, since the data are public.
+
+### References:
+
+[https://medium.com/@aaron_lu1/firebase-cloud-firestore-add-set-update-delete-get-data-6da566513b1b](https://medium.com/@aaron_lu1/firebase-cloud-firestore-add-set-update-delete-get-data-6da566513b1b)
