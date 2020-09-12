@@ -44,6 +44,13 @@ Jekyll is powerwful but sometimes not very smart. It expect a certain data struc
 <a name="dev_tools"></a>
 ### What tools to use for dev?
 
+Normally, you would expect some all included software, where you would write your code and see the output. Here everything will be at the end displayed in web browsers, on computers, tablets or smartphones, and each combination of display and web browser is unique. So, the all in one solution doesn't exist (to my knowledge at least).
+
+The way it works:
+- write code in any text editor
+- look at the results in several web browsers
+- use web browser **inspector** to tweak small features before adding them to the source code
+
 Maybe you know what works the best for you. Here are a few suggestions that can get you started.
 
 For CSS, HTML and JS:
