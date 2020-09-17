@@ -67,7 +67,7 @@ Musicians (Jazz concert):
 
 | Participants | Companies |
 |--------------|---|
-| 250 | 25 |
+| 260 | 25 |
 
 ## 7th edition (2018)
 
