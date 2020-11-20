@@ -4,6 +4,8 @@ Here, you will find the name of the braves that worked for your success.
 
 ## 9th edition (birth of CARaDOC) (2020)
 
+For this edition, we tried to organized an onsite event in April 2020, we it got posponed to November 2020 and became an online event. We had used graduateland.com as our online platform.
+
 - April lead organizer: Oscar de la Cruz (CS)
 - November lead organizer : Yuliia Shymko (ENS)
 - President of ATACS: Felipe Gonzales Venegas (CS)
