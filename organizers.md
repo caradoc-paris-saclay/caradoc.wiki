@@ -18,12 +18,18 @@ Company team
 - Corporate Affaire Officier: Riya George
 - Corporate Affaire Officier: Ernesto Araya
 - Corporate Affaire Officier: Katrina Glebova
+- Corporate Affaire Officier: Taha Ajnada (CS)
+- Corporate Affaire Officier: Zoé Favier
+- Corporate Affaire Officier: Do Edmon Sanou
+- Corporate Affaire Officier: Pradeed Ds
+- Corporate Affaire Officier: Mai Vuong
+- Corporate Affaire Officier: Mohama Nazar 
 
 Communication team
 
 - Team Leader: Khadidja Bouziane (UVSQ)
 - Communication Officer: Pooja Sharma
-- Communication Officer: 
+- Communication Officer: Reegan Aruldoss
 
 Program and logistic team
 - Program Team Lader: Yuliia Shymko (ENS)
