@@ -29,7 +29,6 @@ Program and logistic team
 - Program Team Lader: Yuliia Shymko (ENS)
 - Program Officer: Tiago Rocha Gonçalves (CS)
 - Program Officer: Tong Yu (CS)
-- Program Officer: Irena Lystopad (PhD)
 - Logistics Team Leader (April): Felipe	Gonzalez
 - Logistics Officer: Nazim Sarica 
 
@@ -39,6 +38,9 @@ Website team
 - Web dev: Yanis Sassi
 - Web dev: Alaul Islam
 
+Sponsorship team:
+
+- Sponsorship Manager: Irena Lystopad (PhD)
 
 Contributors
 
