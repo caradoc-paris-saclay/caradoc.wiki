@@ -65,12 +65,12 @@ For this edition, we tried to organize an onsite event in April 2020, we it got 
 - CFO: Arnaud Gallant (CS)
 
 
-**CentraleSupelec Team**
+**CentraleSupelec Contacts**
 
 - Bich-Lièn Doan
 - Nathalie Cornay
 
-**Paris-Saclay Team**
+**Paris-Saclay Contacts**
 
 - Sylvie Pommier
 - Hamida Muller
