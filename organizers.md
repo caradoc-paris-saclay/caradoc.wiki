@@ -11,35 +11,34 @@ Here, you will find the name of the braves that worked for your success.
 
 Company team
 
-- Abarna (INRA)
-- Renata	Porciuncula Baptista
-- Lukas Sohl
-- Riya	George
+- Team leader (April): Abarna (INRA)
+- Team leader (Nov): Renata	Porciuncula Baptista
+- Corporate Affaire Officier: Lukas Sohl
+- Corporate Affaire Officier: Agathe	Mocellin
+- Corporate Affaire Officier: Riya George
+- Corporate Affaire Officier: Ernesto Araya
+- Corporate Affaire Officier: Katrina Glebova
 
 Communication team
 
-- Khadidja Bouziane
-- Pooja Sharma
+- Team Leader: Khadidja Bouziane (UVSQ)
+- Communication Officer: Pooja Sharma
+- Communication Officer: 
 
 Program and logistic team
-
-- Tiago	Rocha Gonçalves
-- Tong	Yu
-- Nazim	Sarica
+- Program Team Lader: Yuliia Shymko (ENS)
+- Program Officer: Tiago Rocha Gonçalves (CS)
+- Program Officer: Tong Yu (CS)
+- Program Officer: Irena Lystopad (PhD)
+- Logistics Team Leader (April): Felipe	Gonzalez
+- Logistics Officer: Nazim Sarica 
 
 Website team
 
-- Arnaud Gallant
-- Yanis Sassi
-- Alaul Islam
+- Team leader: Arnaud Gallant 
+- Web dev: Yanis Sassi
+- Web dev: Alaul Islam
 
-- Khadidja (UVSQ)
-- Tiago (CS)
-- Agathe	Mocellin
-- Arnaud	Gallant
-- Ernesto	Araya
-- Felipe	Gonzalez
-- Katrina	Glebova
 
 Contributors
 
