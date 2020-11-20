@@ -5,7 +5,7 @@ Here, you will find the name of the braves that worked for your success.
 ## 9th edition (birth of CARaDOC) (2020)
 
 - April lead organizer: Oscar de la Cruz (CS)
-- Nov lead organizer : Yuliia Shymko (ENS)
+- November lead organizer : Yuliia Shymko (ENS)
 - President of ATACS: Felipe Gonzales Venegas (CS)
 - Treasurer of ATACS: Nicolas Moron (CS)
 
