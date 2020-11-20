@@ -9,7 +9,7 @@ Here, you will find the name of the braves that worked for your success.
 - President of ATACS: Felipe Gonzales Venegas (CS)
 - Treasurer of ATACS: Nicolas Moron (CS)
 
-Company team
+**Company team**
 
 - Team leader (April): Abarna (INRA)
 - Team leader (Nov): Renata	Porciuncula Baptista
@@ -27,7 +27,7 @@ Company team
 	-  Mai Vuong
 	-  Mohama Nazar 
 
-Communication team
+**Communication team**
 
 - Team Leader: Khadidja Bouziane (UVSQ)
 
@@ -35,7 +35,7 @@ Communication team
 	- Pooja Sharma
 	- Reegan Aruldoss
 
-Program and logistic team
+**Program and logistic team**
 
 - Program Team Lader: Yuliia Shymko (ENS)
 
@@ -47,28 +47,28 @@ Program and logistic team
 - Logistics Officer
 	- Nazim Sarica
 
-Website team
+**Website team**
 
 - Team leader: Arnaud Gallant (CS)
 - Web developers:
 	- Alaul Islam
 	- Yanis Sassi (CEA)
 	
-Sponsorship team:
+**Sponsorship team**
 
 - Sponsorship Manager: Irena Lystopad (PhD)
 
-Financial direction:
+**Financial direction**
 
 - CFO: Arnaud Gallant (CS)
 
 
-CentraleSupelec Team:
+**CentraleSupelec Team**
 
 - Bich-Lièn Doan
 - Nathalie Cornay
 
-Paris-Saclay Team:
+**Paris-Saclay Team**
 
 - Sylvie Pommier
 - Hamida Muller
@@ -79,14 +79,14 @@ Paris-Saclay Team:
 - President of ATACS: Jean Hassler (CS)
 - Treasurer of ATACS: Ferréol Binot (CS)
 
-Organisers:
+**Organisers**
 
 - Felipe Gonzales Venegas (CS)
 - David Marchal (CS)
 - Corentin Grimaldi (CS)
 - Pierre Cordesse (X)
 
-Important contributors:
+**Important contributors**
 
 - Priyanka Das (esthetic design poster + website) (Ext)
 - Sarah Binot (desgin of posters) (Ext)
