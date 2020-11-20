@@ -29,22 +29,23 @@ Program and logistic team
 - Program Team Lader: Yuliia Shymko (ENS)
 - Program Officer: Tiago Rocha Gonçalves (CS)
 - Program Officer: Tong Yu (CS)
-- Logistics Team Leader (April): Felipe	Gonzalez
+- Logistics Team Leader (April): Felipe	Gonzalez (CS)
 - Logistics Officer: Nazim Sarica 
 
 Website team
 
-- Team leader: Arnaud Gallant 
-- Web dev: Yanis Sassi
+- Team leader: Arnaud Gallant (CS)
+- Web dev: Yanis Sassi (CEA)
 - Web dev: Alaul Islam
 
 Sponsorship team:
 
 - Sponsorship Manager: Irena Lystopad (PhD)
 
-Contributors
+Financial director:
 
 - Arnaud Gallant (CS)
+
 
 CentraleSupelec Team:
 
