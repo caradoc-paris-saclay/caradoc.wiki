@@ -13,23 +13,27 @@ Company team
 
 - Team leader (April): Abarna (INRA)
 - Team leader (Nov): Renata	Porciuncula Baptista
-- Corporate Affaire Officier: Lukas Sohl
-- Corporate Affaire Officier: Agathe	Mocellin
-- Corporate Affaire Officier: Riya George
-- Corporate Affaire Officier: Ernesto Araya
-- Corporate Affaire Officier: Katrina Glebova
-- Corporate Affaire Officier: Taha Ajnada (CS)
-- Corporate Affaire Officier: Zoé Favier
-- Corporate Affaire Officier: Do Edmon Sanou
-- Corporate Affaire Officier: Pradeed Ds
-- Corporate Affaire Officier: Mai Vuong
-- Corporate Affaire Officier: Mohama Nazar 
+
+- Corporate Affaire Officiers:
+	- Lukas Sohl
+	- Agathe	Mocellin
+	-  Riya George
+	-  Ernesto Araya
+	-  Katrina Glebova
+	-  Taha Ajnada (CS)
+	-  Zoé Favier
+	-  Do Edmon Sanou
+	-  Pradeed Ds
+	-  Mai Vuong
+	-  Mohama Nazar 
 
 Communication team
 
 - Team Leader: Khadidja Bouziane (UVSQ)
-- Communication Officer: Pooja Sharma
-- Communication Officer: Reegan Aruldoss
+
+- Communication Officers:
+	- Pooja Sharma
+	- Reegan Aruldoss
 
 Program and logistic team
 - Program Team Lader: Yuliia Shymko (ENS)
