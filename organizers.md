@@ -4,16 +4,39 @@ Here, you will find the name of the braves that worked for your success.
 
 ## 9th edition (birth of CARaDOC) (2020)
 
-- Team leader: Oscar de la Cruz (CS)
+- April lead organizer: Oscar de la Cruz (CS)
+- Nov lead organizer : Yuliia Shymko (ENS)
 - President of ATACS: Felipe Gonzales Venegas (CS)
 - Treasurer of ATACS: Nicolas Moron (CS)
 
-Organisers :
+Company team:
 
 - Abarna (INRA)
+- Renata	Porciuncula Baptista
+- Lukas Sohl
+- Riya	George
+
+Communication team
+- Khadidja Bouziane
+- Pooja Sharma
+
+Program and logistic team
+- Tiago	Rocha Gonçalves
+- Tong	Yu
+- Nazim	Sarica
+
+Website team
+- Arnaud Gallant
+- Yanis Sassi
+- Alaul Islam
+
 - Khadidja (UVSQ)
 - Tiago (CS)
-- Cécile (INRA)
+- Agathe	Mocellin
+- Arnaud	Gallant
+- Ernesto	Araya
+- Felipe	Gonzalez
+- Katrina	Glebova
 
 Contributors:
 
