@@ -36,25 +36,31 @@ Communication team
 	- Reegan Aruldoss
 
 Program and logistic team
+
 - Program Team Lader: Yuliia Shymko (ENS)
-- Program Officer: Tiago Rocha Gonçalves (CS)
-- Program Officer: Tong Yu (CS)
+
+	Program Officers:
+		- Tiago Rocha Gonçalves (CS)
+		- Tong Yu (CS)
+		
 - Logistics Team Leader (April): Felipe	Gonzalez (CS)
-- Logistics Officer: Nazim Sarica 
+- Logistics Officer
+	- Nazim Sarica
 
 Website team
 
 - Team leader: Arnaud Gallant (CS)
-- Web dev: Yanis Sassi (CEA)
-- Web dev: Alaul Islam
-
+- Web developers:
+	- Alaul Islam
+	- Yanis Sassi (CEA)
+	
 Sponsorship team:
 
 - Sponsorship Manager: Irena Lystopad (PhD)
 
 Financial director:
 
-- Arnaud Gallant (CS)
+- CFO: Arnaud Gallant (CS)
 
 
 CentraleSupelec Team:
