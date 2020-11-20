@@ -1,6 +1,6 @@
 # Hall of Fame
 
-Here, you will find the name of the braves that worked for your success.
+Here, you will find the names of the braves that worked for your success.
 
 ## 9th edition (birth of CARaDOC) (2020)
 
