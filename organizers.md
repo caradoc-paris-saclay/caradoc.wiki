@@ -11,58 +11,34 @@ For this edition, we tried to organize an onsite event in April 2020, we it got 
 - President of ATACS: Felipe Gonzales Venegas (CS)
 - Treasurer of ATACS: Nicolas Moron (CS)
 
-**Company team**
+**Organizers**
 
-- Team leader (April): Abarna (INRA)
-- Team leader (Nov): Renata	Porciuncula Baptista
-
-- Corporate Affaire Officiers:
-	- Lukas Sohl
-	- Agathe	Mocellin
-	-  Riya George
-	-  Ernesto Araya
-	-  Katrina Glebova
-	-  Taha Ajnada (CS)
-	-  Zoé Favier
-	-  Do Edmon Sanou
-	-  Pradeed Ds
-	-  Mai Vuong
-	-  Mohama Nazar 
-
-**Communication team**
-
-- Team Leader: Khadidja Bouziane (UVSQ)
-
-- Communication Officers:
-	- Pooja Sharma
-	- Reegan Aruldoss
-
-**Program and logistic team**
-
-- Program Team Lader: Yuliia Shymko (ENS)
-
-	Program Officers:
-		- Tiago Rocha Gonçalves (CS)
-		- Tong Yu (CS)
-		
-- Logistics Team Leader (April): Felipe	Gonzalez (CS)
-- Logistics Officer
-	- Nazim Sarica
-
-**Website team**
-
-- Team leader: Arnaud Gallant (CS)
-- Web developers:
-	- Alaul Islam
-	- Yanis Sassi (CEA)
-	
-**Sponsorship team**
-
-- Sponsorship Manager: Irena Lystopad (PhD)
-
-**Financial direction**
-
-- CFO: Arnaud Gallant (CS)
+- Abarna (INRA)
+- Renata Porciuncula Baptista
+- Lukas Sohl
+- Agathe	Mocellin
+- Riya George
+- Ernesto Araya
+- Katrina Glebova
+- Taha Ajnada (CS)
+- Zoé Favier
+- Do Edmon Sanou
+- Pradeed Ds
+- Mai Vuong
+- Mohama Nazar 
+- Khadidja Bouziane (UVSQ)
+- Pooja Sharma
+- Reegan Aruldoss
+- Yuliia Shymko (ENS)
+- Tiago Rocha Gonçalves (CS)
+- Tong Yu (CS)	
+- Felipe	Gonzalez (CS)
+- Nazim Sarica
+- Arnaud Gallant (CS)
+- Alaul Islam
+- Yanis Sassi (CEA)
+- Irena Lystopad (PhD)
+- Arnaud Gallant (CS)
 
 
 **CentraleSupelec Contacts**
