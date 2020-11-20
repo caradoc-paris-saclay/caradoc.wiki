@@ -58,7 +58,7 @@ Sponsorship team:
 
 - Sponsorship Manager: Irena Lystopad (PhD)
 
-Financial director:
+Financial direction:
 
 - CFO: Arnaud Gallant (CS)
 
