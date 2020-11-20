@@ -9,7 +9,7 @@ Here, you will find the name of the braves that worked for your success.
 - President of ATACS: Felipe Gonzales Venegas (CS)
 - Treasurer of ATACS: Nicolas Moron (CS)
 
-Company team:
+Company team
 
 - Abarna (INRA)
 - Renata	Porciuncula Baptista
@@ -17,15 +17,18 @@ Company team:
 - Riya	George
 
 Communication team
+
 - Khadidja Bouziane
 - Pooja Sharma
 
 Program and logistic team
+
 - Tiago	Rocha Gonçalves
 - Tong	Yu
 - Nazim	Sarica
 
 Website team
+
 - Arnaud Gallant
 - Yanis Sassi
 - Alaul Islam
@@ -38,7 +41,7 @@ Website team
 - Felipe	Gonzalez
 - Katrina	Glebova
 
-Contributors:
+Contributors
 
 - Arnaud Gallant (CS)
 
