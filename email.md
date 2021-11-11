@@ -86,15 +86,5 @@ The redirections are managed from the main OVH customer account website:
 
 From their, you add e-mail accounts, change redirection rules and add more space to the e-mail account.
 
-<a name="others"></a>
-## Other Email Account
-
-We have a few other gmail accounts:
-
-- caradoc.paris.saclay@gmail.com -> used for online services (firebase / OVH)
-- noreply.caradoc@gmail.com -> used for automated email services
-- caradoc.saclay@gmail.com -> used for Facebook
-
-
 
 
