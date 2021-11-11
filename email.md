@@ -59,9 +59,9 @@ https://drive.google.com/file/d/1XloQ1UsnJ56l74lKqZyemoHdreuVwzo2/view?usp=shari
 
 Go to your favorite e-mail client software (Thunderbird, Outlook or Mail) or use the above mentioned EM Client. Then, add an e-mail account using the following parameters:
 
-- e-mail address: contact@caradoc-paris-saclay.fr
+- e-mail address: <img src="./images/email_addr.png" alt="alt text" width=225>
  
-- user name: contact[at]caradoc-paris-saclay.fr
+- user name: <img src="./images/email_addr.png" alt="alt text" width=225>
 
 - Password: contact the team 
 
